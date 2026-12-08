@@ -1,0 +1,302 @@
+{
+    "get_pricing":  {
+                        "success":  true,
+                        "message":  "Pricing configuration retrieved successfully.",
+                        "data":  {
+                                     "entrance":  {
+                                                      "weekday_regular":  230,
+                                                      "weekend_regular":  250,
+                                                      "senior_discount_percent":  20,
+                                                      "child_rate":  0
+                                                  },
+                                     "promo":  {
+                                                   "enabled":  false,
+                                                   "title":  "MARCH SPECIAL PROMO",
+                                                   "badge_label":  "PROMO (MARCH 1–15, 2026)",
+                                                   "banner_note":  "Special Promo Admission Rates! Experience world-class wave pools and slides at discounted rates.",
+                                                   "date_mode":  "dates",
+                                                   "start_date":  "2026-03-01",
+                                                   "end_date":  "2026-03-15",
+                                                   "weekday_rate":  150,
+                                                   "weekend_rate":  180,
+                                                   "is_currently_active":  false
+                                               },
+                                     "cottages":  {
+                                                      "small_cottage":  {
+                                                                            "key":  "small_cottage",
+                                                                            "name":  "Small Cottage",
+                                                                            "price":  1000,
+                                                                            "pax":  10,
+                                                                            "icon":  "🛖",
+                                                                            "image":  "assets/images/cottage_small_cottage.jpg?v=2",
+                                                                            "desc":  "Comfortable native nipa cottage with wooden picnic dining table"
+                                                                        },
+                                                      "small_gazebo":  {
+                                                                           "key":  "small_gazebo",
+                                                                           "name":  "Small Gazebo",
+                                                                           "price":  1200,
+                                                                           "pax":  15,
+                                                                           "icon":  "⛱️",
+                                                                           "image":  "assets/images/cottage_small_gazebo.jpg?v=2",
+                                                                           "desc":  "Shaded open-air poolside gazebo with elevated wooden flooring"
+                                                                       },
+                                                      "valley":  {
+                                                                     "key":  "valley",
+                                                                     "name":  "Valley Cottage",
+                                                                     "price":  1200,
+                                                                     "pax":  15,
+                                                                     "icon":  "🌴",
+                                                                     "image":  "assets/images/cottage_small_gazebo.jpg?v=2",
+                                                                     "desc":  "Picturesque garden cottage nestled near palm trees and lazy river"
+                                                                 },
+                                                      "big_gazebo":  {
+                                                                         "key":  "big_gazebo",
+                                                                         "name":  "Big Gazebo",
+                                                                         "price":  1500,
+                                                                         "pax":  20,
+                                                                         "icon":  "🎪",
+                                                                         "image":  "assets/images/cottage_big_gazebo.jpg?v=2",
+                                                                         "desc":  "Large family pavilion ideal for reunions and pool celebrations"
+                                                                     },
+                                                      "big_lane":  {
+                                                                       "key":  "big_lane",
+                                                                       "name":  "Big Lane",
+                                                                       "price":  1800,
+                                                                       "pax":  25,
+                                                                       "icon":  "🏊",
+                                                                       "image":  "assets/images/cottage_big_lane.jpg?v=2",
+                                                                       "desc":  "Spacious poolside veranda along the main swimming pool lane"
+                                                                   },
+                                                      "cavana":  {
+                                                                     "key":  "cavana",
+                                                                     "name":  "Cavana (VIP Cabana)",
+                                                                     "price":  2000,
+                                                                     "pax":  25,
+                                                                     "icon":  "🏖️",
+                                                                     "image":  "assets/images/cottage_cavana.jpg?v=2",
+                                                                     "desc":  "Premium large cabana with extra-wide lounging deck and privacy screens"
+                                                                 },
+                                                      "veranda_ac":  {
+                                                                         "key":  "veranda_ac",
+                                                                         "name":  "Veranda (with AC)",
+                                                                         "price":  3500,
+                                                                         "pax":  25,
+                                                                         "icon":  "❄️",
+                                                                         "image":  "assets/images/cottage_veranda_ac.jpg?v=2",
+                                                                         "desc":  "Luxury enclosed air-conditioned lounge suite with pool view windows"
+                                                                     }
+                                                  },
+                                     "rooms":  {
+                                                   "standard":  {
+                                                                    "key":  "standard",
+                                                                    "name":  "Standard Room",
+                                                                    "price10hr":  2000,
+                                                                    "price22hr":  3500,
+                                                                    "pax":  2,
+                                                                    "freeEntrance":  2,
+                                                                    "icon":  "🛏️",
+                                                                    "image":  "assets/images/cabanas.jpg",
+                                                                    "desc":  "Cozy aircon room with queen bed, cable TV, private bathroom. Includes FREE entrance for 2 Pax."
+                                                                },
+                                                   "family":  {
+                                                                  "key":  "family",
+                                                                  "name":  "Family Room",
+                                                                  "price10hr":  3500,
+                                                                  "price22hr":  5000,
+                                                                  "pax":  4,
+                                                                  "freeEntrance":  4,
+                                                                  "icon":  "👨‍👩‍👧‍👦",
+                                                                  "image":  "assets/images/cabanas.jpg",
+                                                                  "desc":  "Spacious aircon suite with 2 double beds, hot/cold shower, minibar. Accommodates up to 10 Guests. Includes FREE entrance for 4 Pax."
+                                                              },
+                                                   "barkada":  {
+                                                                   "key":  "barkada",
+                                                                   "name":  "Barkada Room",
+                                                                   "price10hr":  12000,
+                                                                   "price22hr":  20000,
+                                                                   "pax":  15,
+                                                                   "freeEntrance":  12,
+                                                                   "icon":  "👥",
+                                                                   "image":  "assets/images/cabanas.jpg",
+                                                                   "desc":  "Giant dormitory aircon villa for groups (12–20 Pax). Includes FREE entrance for 12 Pax."
+                                                               },
+                                                   "extra_person":  {
+                                                                        "name":  "Extra Person Surcharge",
+                                                                        "price10hr":  500,
+                                                                        "price22hr":  1000
+                                                                    }
+                                               },
+                                     "corkages":  {
+                                                      "speaker":  {
+                                                                      "key":  "speaker",
+                                                                      "name":  "Portable Speaker",
+                                                                      "price":  200,
+                                                                      "price_display":  "₱100 – ₱300",
+                                                                      "desc":  "Portable bluetooth or karaoke sound box"
+                                                                  },
+                                                      "rice_cooker":  {
+                                                                          "key":  "rice_cooker",
+                                                                          "name":  "Rice Cooker",
+                                                                          "price":  150,
+                                                                          "price_display":  "₱150 – ₱200",
+                                                                          "desc":  "Electric automatic rice cooker"
+                                                                      },
+                                                      "kettle":  {
+                                                                     "key":  "kettle",
+                                                                     "name":  "Electric Kettle",
+                                                                     "price":  150,
+                                                                     "price_display":  "₱150",
+                                                                     "desc":  "Electric water boiler or kettle"
+                                                                 },
+                                                      "fan":  {
+                                                                  "key":  "fan",
+                                                                  "name":  "Electric Fan",
+                                                                  "price":  150,
+                                                                  "price_display":  "₱100 – ₱200",
+                                                                  "desc":  "Portable stand or desk electric fan"
+                                                              }
+                                                  }
+                                 }
+                    },
+    "get_current_customer":  {
+                                 "success":  false,
+                                 "message":  "No active customer session.",
+                                 "data":  null
+                             },
+    "get_tickets":  {
+                        "success":  true,
+                        "message":  "Invalid action",
+                        "data":  [
+                                     {
+                                         "id":  1,
+                                         "ticket_code":  "TCK-735D",
+                                         "ticket_name":  "Day Pass - Adult Admission",
+                                         "category":  "Day Pass",
+                                         "price":  "200.00",
+                                         "available_qty":  500,
+                                         "validity_days":  1,
+                                         "description":  "Access to all wave pools and slides during daytime.",
+                                         "status":  "Active",
+                                         "created_at":  "2026-08-23 00:23:35"
+                                     },
+                                     {
+                                         "id":  2,
+                                         "ticket_code":  "TCK-KID-DAY",
+                                         "ticket_name":  "Day Pass - Child Admission",
+                                         "category":  "Day Pass",
+                                         "price":  "230.00",
+                                         "available_qty":  500,
+                                         "validity_days":  1,
+                                         "description":  "Access for children under 4ft height.",
+                                         "status":  "Active",
+                                         "created_at":  "2026-08-23 00:23:35"
+                                     },
+                                     {
+                                         "id":  3,
+                                         "ticket_code":  "TCK-D92D",
+                                         "ticket_name":  "Day Pass - Senior / PWD",
+                                         "category":  "Day Pass",
+                                         "price":  "230.00",
+                                         "available_qty":  500,
+                                         "validity_days":  1,
+                                         "description":  "Discounted day rate for Seniors \u0026 PWD cardholders.",
+                                         "status":  "Active",
+                                         "created_at":  "2026-08-23 00:23:35"
+                                     },
+                                     {
+                                         "id":  4,
+                                         "ticket_code":  "TCK-B64E",
+                                         "ticket_name":  "Night Pass - Adult Admission",
+                                         "category":  "Night Pass",
+                                         "price":  "250.00",
+                                         "available_qty":  500,
+                                         "validity_days":  1,
+                                         "description":  "Evening access with illuminated pool lights.",
+                                         "status":  "Active",
+                                         "created_at":  "2026-08-23 00:23:35"
+                                     },
+                                     {
+                                         "id":  5,
+                                         "ticket_code":  "TCK-VIP-CABANA",
+                                         "ticket_name":  "VIP Cabana Day Pass",
+                                         "category":  "VIP Pass",
+                                         "price":  "230.00",
+                                         "available_qty":  500,
+                                         "validity_days":  1,
+                                         "description":  "Includes private shaded cabana and priority pool access.",
+                                         "status":  "Active",
+                                         "created_at":  "2026-08-23 00:23:35"
+                                     }
+                                 ]
+                    },
+    "get_attractions":  {
+                            "success":  true,
+                            "message":  "Invalid action",
+                            "data":  [
+                                         {
+                                             "id":  8,
+                                             "name":  "5-Story Aqua Cyclone Twin Slides",
+                                             "type":  "5-Story Speed Slides",
+                                             "description":  "The iconic Coco Valley landmark stone cliff with 4 multi-color high-speed body water slides (blue, red, yellow, green) descending into deep cooling splashdown plunge pools.",
+                                             "image_icon":  "🎢",
+                                             "image_path":  "assets/images/slides.jpg",
+                                             "capacity_pax":  "150 Riders / hr",
+                                             "status":  "Open",
+                                             "operating_hours":  "08:00 AM - 05:00 PM / 07:00 PM - 03:00 AM",
+                                             "maintenance_schedule":  "Routine Daily Inspection",
+                                             "created_at":  "2026-10-02 04:37:24",
+                                             "maintenance_reason":  "",
+                                             "maintenance_issue":  "",
+                                             "maintenance_remarks":  ""
+                                         },
+                                         {
+                                             "id":  9,
+                                             "name":  "Lazy Coconut River \u0026 Rainbow Bridges",
+                                             "type":  "Scenic River Float",
+                                             "description":  "Grab an inflatable ring float and cruise through our 500-meter winding river passing beneath charming red arched bridges, towering coconut trees, and refreshing water sprayers.",
+                                             "image_icon":  "🥥",
+                                             "image_path":  "assets/images/lazy_river.jpg",
+                                             "capacity_pax":  "300 Floaters",
+                                             "status":  "Open",
+                                             "operating_hours":  "07:00 AM - 05:00 PM / 07:00 PM - 04:00 AM",
+                                             "maintenance_schedule":  "Continuous Current System Check",
+                                             "created_at":  "2026-10-02 04:37:24",
+                                             "maintenance_reason":  "",
+                                             "maintenance_issue":  "",
+                                             "maintenance_remarks":  ""
+                                         },
+                                         {
+                                             "id":  10,
+                                             "name":  "Illuminated Night Swimming Experience",
+                                             "type":  "Night Shift (7 PM – 4 AM)",
+                                             "description":  "Experience Coco Valley when the sun goes down! Underwater multi-color LED lighting illuminates the pools, accompanied by soothing music and cool poolside breezes under the stars.",
+                                             "image_icon":  "🌙",
+                                             "image_path":  "assets/images/night_view.jpg",
+                                             "capacity_pax":  "400+ Swimmers",
+                                             "status":  "Open",
+                                             "operating_hours":  "07:00 PM - 04:00 AM Daily",
+                                             "maintenance_schedule":  "LED System \u0026 Night Audio Check",
+                                             "created_at":  "2026-10-02 04:37:24",
+                                             "maintenance_reason":  "",
+                                             "maintenance_issue":  "",
+                                             "maintenance_remarks":  ""
+                                         },
+                                         {
+                                             "id":  12,
+                                             "name":  "Kiddie Mushroom Splash Kingdom",
+                                             "type":  "Kids Splash Playground",
+                                             "description":  "A safe zero-depth and shallow splash pool playground featuring giant mushroom water umbrella showers, mini rainbow slides, water spray jets, and colorful lollipop garden decor.",
+                                             "image_icon":  "👶",
+                                             "image_path":  "assets/images/kiddie_splash.jpg",
+                                             "capacity_pax":  "200 Kids \u0026 Families",
+                                             "status":  "Open",
+                                             "operating_hours":  "07:00 AM - 05:00 PM / 07:00 PM - 04:00 AM",
+                                             "maintenance_schedule":  "Hourly Sanitization \u0026 Zero-Depth Check",
+                                             "created_at":  "2026-10-02 04:37:24",
+                                             "maintenance_reason":  "",
+                                             "maintenance_issue":  "",
+                                             "maintenance_remarks":  ""
+                                         }
+                                     ]
+                        }
+}

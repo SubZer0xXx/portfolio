@@ -1,0 +1,2323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coco Valley Richnez Waterpark — Official Customer Booking & Attractions</title>
+    <meta name="description" content="Book your day passes, night swimming, and VIP cabanas online for Coco Valley Richnez Waterpark. Explore thrilling slides, resort pools, and lazy river float.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/customer.css">
+    <!-- Dynamic Pricing Token -->
+    <script>
+        window.COCO_PRICING = {"entrance":{"weekday_regular":230,"weekend_regular":250,"senior_discount_percent":20,"child_rate":0},"promo":{"enabled":false,"title":"MARCH SPECIAL PROMO","badge_label":"PROMO (MARCH 1\u201315, 2026)","banner_note":"Special Promo Admission Rates! Experience world-class wave pools and slides at discounted rates.","date_mode":"dates","start_date":"2026-03-01","end_date":"2026-03-15","weekday_rate":150,"weekend_rate":180,"is_currently_active":false},"cottages":{"small_cottage":{"key":"small_cottage","name":"Small Cottage","price":1000,"pax":10,"icon":"\ud83d\uded6","image":"assets\/images\/cottage_small_cottage.jpg?v=2","desc":"Comfortable native nipa cottage with wooden picnic dining table"},"small_gazebo":{"key":"small_gazebo","name":"Small Gazebo","price":1200,"pax":15,"icon":"\u26f1\ufe0f","image":"assets\/images\/cottage_small_gazebo.jpg?v=2","desc":"Shaded open-air poolside gazebo with elevated wooden flooring"},"valley":{"key":"valley","name":"Valley Cottage","price":1200,"pax":15,"icon":"\ud83c\udf34","image":"assets\/images\/cottage_small_gazebo.jpg?v=2","desc":"Picturesque garden cottage nestled near palm trees and lazy river"},"big_gazebo":{"key":"big_gazebo","name":"Big Gazebo","price":1500,"pax":20,"icon":"\ud83c\udfaa","image":"assets\/images\/cottage_big_gazebo.jpg?v=2","desc":"Large family pavilion ideal for reunions and pool celebrations"},"big_lane":{"key":"big_lane","name":"Big Lane","price":1800,"pax":25,"icon":"\ud83c\udfca","image":"assets\/images\/cottage_big_lane.jpg?v=2","desc":"Spacious poolside veranda along the main swimming pool lane"},"cavana":{"key":"cavana","name":"Cavana (VIP Cabana)","price":2000,"pax":25,"icon":"\ud83c\udfd6\ufe0f","image":"assets\/images\/cottage_cavana.jpg?v=2","desc":"Premium large cabana with extra-wide lounging deck and privacy screens"},"veranda_ac":{"key":"veranda_ac","name":"Veranda (with AC)","price":3500,"pax":25,"icon":"\u2744\ufe0f","image":"assets\/images\/cottage_veranda_ac.jpg?v=2","desc":"Luxury enclosed air-conditioned lounge suite with pool view windows"}},"rooms":{"standard":{"key":"standard","name":"Standard Room","price10hr":2000,"price22hr":3500,"pax":2,"freeEntrance":2,"icon":"\ud83d\udecf\ufe0f","image":"assets\/images\/cabanas.jpg","desc":"Cozy aircon room with queen bed, cable TV, private bathroom. Includes FREE entrance for 2 Pax."},"family":{"key":"family","name":"Family Room","price10hr":3500,"price22hr":5000,"pax":4,"freeEntrance":4,"icon":"\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\u200d\ud83d\udc66","image":"assets\/images\/cabanas.jpg","desc":"Spacious aircon suite with 2 double beds, hot\/cold shower, minibar. Accommodates up to 10 Guests. Includes FREE entrance for 4 Pax."},"barkada":{"key":"barkada","name":"Barkada Room","price10hr":12000,"price22hr":20000,"pax":15,"freeEntrance":12,"icon":"\ud83d\udc65","image":"assets\/images\/cabanas.jpg","desc":"Giant dormitory aircon villa for groups (12\u201320 Pax). Includes FREE entrance for 12 Pax."},"extra_person":{"name":"Extra Person Surcharge","price10hr":500,"price22hr":1000}},"corkages":{"speaker":{"key":"speaker","name":"Portable Speaker","price":200,"price_display":"\u20b1100 \u2013 \u20b1300","desc":"Portable bluetooth or karaoke sound box"},"rice_cooker":{"key":"rice_cooker","name":"Rice Cooker","price":150,"price_display":"\u20b1150 \u2013 \u20b1200","desc":"Electric automatic rice cooker"},"kettle":{"key":"kettle","name":"Electric Kettle","price":150,"price_display":"\u20b1150","desc":"Electric water boiler or kettle"},"fan":{"key":"fan","name":"Electric Fan","price":150,"price_display":"\u20b1100 \u2013 \u20b1200","desc":"Portable stand or desk electric fan"}}};
+        window.COCO_INITIAL_AVAILABILITY = {"date":"2026-12-08","shift":"day","shift_label":"Day 7:00 AM \u2013 5:00 PM","cottages":{"small_cottage":{"id":"small_cottage","name":"Small Cottage","pax":10,"total_units":10,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":10,"is_available":true},"small_gazebo":{"id":"small_gazebo","name":"Small Gazebo","pax":15,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"valley":{"id":"valley","name":"Valley Cottage","pax":15,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"big_gazebo":{"id":"big_gazebo","name":"Big Gazebo","pax":20,"total_units":5,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":5,"is_available":true},"big_lane":{"id":"big_lane","name":"Big Lane","pax":25,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"cavana":{"id":"cavana","name":"Cavana (VIP Cabana)","pax":25,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"veranda_ac":{"id":"veranda_ac","name":"Veranda (with AC)","pax":25,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"valley_cottage":{"id":"valley","name":"Valley Cottage","pax":15,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"veranda":{"id":"veranda_ac","name":"Veranda (with AC)","pax":25,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true}},"rooms":{"standard":{"id":"standard","name":"Standard Room","pax":2,"max_pax":2,"total_units":4,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":4,"is_available":true},"family":{"id":"family","name":"Family Room","pax":4,"max_pax":10,"total_units":4,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":4,"is_available":true},"barkada":{"id":"barkada","name":"Barkada Room","pax":12,"max_pax":20,"total_units":2,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":2,"is_available":true},"deluxe":{"id":"standard","name":"Standard Room","pax":2,"max_pax":2,"total_units":4,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":4,"is_available":true}},"total_cottages_available":30,"total_cottages_count":30,"total_rooms_available":10,"total_rooms_count":10};
+    </script>
+    <!-- Leaflet Map CSS & JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+</head>
+<body>
+
+    <!-- Promo Announcement Bar (Dynamic) -->
+    
+    <!-- Header Navigation -->
+    <header class="navbar" id="siteNavbar">
+        <div class="navbar-container">
+            <a href="#home" class="brand-logo" aria-label="Coco Valley Home">
+                <img src="assets/images/logo.jpg" alt="Coco Valley Water Park Logo" class="brand-logo-img">
+                <div class="brand-logo-text">
+                    <h1>Coco Valley</h1>
+                    <span>Richnez Waterpark</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#attractions" class="nav-link">Attractions</a></li>
+                    <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="#rates" class="nav-link">Passes & Rates</a></li>
+                    <li class="nav-item"><a href="#info" class="nav-link">Guidelines</a></li>
+                    <li class="nav-item"><a href="#reminders" class="nav-link" style="color:#b91c1c; font-weight:700;">Park Alert</a></li>
+                    <li class="nav-item"><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li class="nav-item"><a href="#location" class="nav-link">Location</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions" id="navActionsContainer">
+                <div id="navAuthSection" style="display:flex; align-items:center; gap:0.5rem;">
+                                    <a href="login.php" class="btn btn-outline nav-btn-login" style="text-decoration:none;">
+                        Login
+                    </a>
+                    <a href="register.php" class="btn btn-outline nav-btn-register" style="text-decoration:none; background:var(--primary-light); color:var(--primary); font-weight:700; border-color:var(--primary);">
+                        Register
+                    </a>
+                                </div>
+
+                <button class="btn-book-nav" onclick="CustomerApp.handleBookClick('Day Swim Pass')">
+                    Book Passes
+                </button>
+
+                <!-- Mobile Hamburger Toggle Button -->
+                <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer (Placed outside header to prevent backdrop-filter fixed-position clipping) -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+        <div class="mobile-drawer-header">
+            <a href="#home" class="mobile-drawer-brand">
+                <img src="assets/images/logo.jpg" alt="Coco Valley Logo">
+                <span>Coco Valley</span>
+            </a>
+            <button class="mobile-drawer-close" id="mobileDrawerClose" type="button" aria-label="Close menu">✕</button>
+        </div>
+        <div class="mobile-drawer-body">
+            <div id="mobileAuthHeaderSection">
+                        </div>
+
+            <ul class="mobile-nav-links">
+                <li><a href="#home" class="mobile-nav-link active">Home</a></li>
+                <li><a href="#attractions" class="mobile-nav-link">Attractions & Rides</a></li>
+                <li><a href="#gallery" class="mobile-nav-link">Photo Gallery</a></li>
+                <li><a href="#rates" class="mobile-nav-link">Passes & Rates</a></li>
+                <li><a href="#info" class="mobile-nav-link">Park Info & Rules</a></li>
+                <li><a href="#reminders" class="mobile-nav-link" style="color:#b91c1c; font-weight:700;">Park Alert &amp; Rules</a></li>
+                <li><a href="#reviews" class="mobile-nav-link">Guest Reviews &amp; Feedback</a></li>
+                <li><a href="#location" class="mobile-nav-link">Location & Map</a></li>
+            </ul>
+        </div>
+        <div class="mobile-drawer-footer">
+            <button class="btn-book-nav" style="width:100%; justify-content:center;" onclick="CustomerApp.handleBookClick('Day Swim Pass'); CustomerApp.closeMobileMenu();">
+                Book Passes Now
+            </button>
+            <div id="mobileAuthFooterSection" style="width:100%;">
+                            <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.5rem; width:100%;">
+                    <a href="login.php" class="btn btn-outline" style="justify-content:center; text-decoration:none;">Login</a>
+                    <a href="register.php" class="btn btn-outline" style="justify-content:center; text-decoration:none; background:var(--primary-light); color:var(--primary); font-weight:700;">Register</a>
+                </div>
+                        </div>
+        </div>
+    </div>
+    <!-- Backdrop Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span>Official Customer Booking — Dasmariñas, Cavite</span>
+                </div>
+                <h1 class="hero-title">Experience the Ultimate <span>Water Adventure</span> at Coco Valley!</h1>
+                <p class="hero-subtitle">
+                    Dasmariñas Cavite’s premier waterpark resort! Dive into non-stop excitement with our 5-story twin cyclone slides, relaxing lazy coconut river, refreshing swimming pools, poolside gazebo cabanas, and glowing night swimming.
+                </p>
+
+                <div class="hero-features-list">
+                    <div class="hero-feature-item">
+                        <div class="hero-feature-icon">✓</div>
+                        <span>5-Story Twin Slides</span>
+                    </div>
+                    <div class="hero-feature-item">
+                        <div class="hero-feature-icon">✓</div>
+                        <span>Lazy Coconut River</span>
+                    </div>
+                    <div class="hero-feature-item">
+                        <div class="hero-feature-icon">✓</div>
+                        <span>7:00 PM - 4:00 AM Night Swim</span>
+                    </div>
+                    <div class="hero-feature-item">
+                        <div class="hero-feature-icon">✓</div>
+                        <span>Instant Digital Pass Entry</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions-row" style="display:flex; gap:1rem; flex-wrap:wrap; align-items:center;">
+                    <button class="btn btn-primary" style="padding:0.85rem 1.8rem; font-size:1.05rem;" onclick="CustomerApp.openBookingModal('Day Swim Pass')">
+                        Book Tickets Online →
+                    </button>
+                    <a href="#attractions" class="btn btn-hero-secondary" style="background:rgba(255,255,255,0.12); color:#ffffff !important; border:1.5px solid rgba(255,255,255,0.4); padding:0.85rem 1.8rem; font-size:1.05rem; backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none;">
+                        Explore Features ↓
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Attractions & Features Showcase -->
+    <section class="section" id="attractions">
+        <div class="section-header">
+            <span class="section-tag">PARK ATTRACTIONS & RESORT AMENITIES</span>
+            <h2 class="section-title">World-Class Water Features</h2>
+            <p class="section-description">
+                Designed for water lovers of all ages! Explore thrilling 5-story spiral slide drops, relaxing lazy floating rivers, illuminated night swimming, and colorful kiddie splash pools in Paliparan 3, Dasmariñas.
+            </p>
+        </div>
+
+        <div class="attractions-grid" id="attractionsGrid">
+
+            <!-- 1. Aqua Cyclone Twin Slides -->
+            <div class="attraction-card">
+                <div class="attraction-banner">
+                    <img src="assets/images/slides.jpg" alt="5-Story Aqua Cyclone Twin Slides" class="attraction-img" onerror="this.onerror=null; this.src='assets/images/slides.jpg';">
+                    <span class="attraction-badge badge-open">Open</span>
+                    <div style="position:absolute; bottom:0; left:0; right:0; height:65%; background:linear-gradient(to top, rgba(15,23,42,0.85) 0%, rgba(15,23,42,0.4) 60%, transparent 100%); pointer-events:none;"></div>
+                </div>
+                <div class="attraction-body">
+                    <div>
+                        <h3 class="attraction-title" style="font-family:'Outfit',sans-serif; font-size:1.25rem; font-weight:800; color:#0f172a; margin-bottom:0.45rem; line-height:1.3;">5-Story Aqua Cyclone Twin Slides</h3>
+                        <div class="attraction-meta" style="display:flex; flex-wrap:wrap; gap:0.6rem; font-size:0.82rem; color:#0284c7; margin-bottom:0.75rem; font-weight:700;">
+                            <span style="background:#e0f2fe; padding:0.25rem 0.65rem; border-radius:20px;">5-Story Speed Slides</span>
+                            <span style="background:#f1f5f9; color:#475569; padding:0.25rem 0.65rem; border-radius:20px;">150 Riders / hr</span>
+                        </div>
+                        <p class="attraction-desc" style="font-size:0.88rem; color:#475569; line-height:1.55; margin-bottom:1.35rem;">The iconic Coco Valley landmark stone cliff with 4 multi-color high-speed body water slides (blue, red, yellow, green) descending into deep cooling splashdown plunge pools.</p>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%; font-size:0.92rem; font-weight:700; border-radius:12px; padding:0.8rem 1rem; display:flex; align-items:center; justify-content:center; gap:0.4rem; box-shadow:0 4px 14px rgba(2, 132, 199, 0.35);" onclick="CustomerApp.openBookingModal('Day Swim Pass')">
+                        Book Admission Pass
+                    </button>
+                </div>
+            </div>
+
+            <!-- 2. Lazy Coconut River -->
+            <div class="attraction-card">
+                <div class="attraction-banner">
+                    <img src="assets/images/lazy_river.jpg" alt="Lazy Coconut River & Rainbow Bridges" class="attraction-img" onerror="this.onerror=null; this.src='assets/images/lazy_river.jpg';">
+                    <span class="attraction-badge badge-open">Open</span>
+                    <div style="position:absolute; bottom:0; left:0; right:0; height:65%; background:linear-gradient(to top, rgba(15,23,42,0.85) 0%, rgba(15,23,42,0.4) 60%, transparent 100%); pointer-events:none;"></div>
+                </div>
+                <div class="attraction-body">
+                    <div>
+                        <h3 class="attraction-title" style="font-family:'Outfit',sans-serif; font-size:1.25rem; font-weight:800; color:#0f172a; margin-bottom:0.45rem; line-height:1.3;">Lazy Coconut River & Rainbow Bridges</h3>
+                        <div class="attraction-meta" style="display:flex; flex-wrap:wrap; gap:0.6rem; font-size:0.82rem; color:#0284c7; margin-bottom:0.75rem; font-weight:700;">
+                            <span style="background:#e0f2fe; padding:0.25rem 0.65rem; border-radius:20px;">Scenic River Float</span>
+                            <span style="background:#f1f5f9; color:#475569; padding:0.25rem 0.65rem; border-radius:20px;">300 Floaters</span>
+                        </div>
+                        <p class="attraction-desc" style="font-size:0.88rem; color:#475569; line-height:1.55; margin-bottom:1.35rem;">Grab an inflatable ring float and cruise through our 500-meter winding river passing beneath charming red arched bridges, towering coconut trees, and refreshing water sprayers.</p>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%; font-size:0.92rem; font-weight:700; border-radius:12px; padding:0.8rem 1rem; display:flex; align-items:center; justify-content:center; gap:0.4rem; box-shadow:0 4px 14px rgba(2, 132, 199, 0.35);" onclick="CustomerApp.openBookingModal('Day Swim Pass')">
+                        Book Admission Pass
+                    </button>
+                </div>
+            </div>
+
+            <!-- 3. Night Swimming Experience -->
+            <div class="attraction-card">
+                <div class="attraction-banner">
+                    <img src="assets/images/night_view.jpg" alt="Illuminated Night Swimming Experience" class="attraction-img" onerror="this.onerror=null; this.src='assets/images/night_view.jpg';">
+                    <span class="attraction-badge badge-open">Open</span>
+                    <div style="position:absolute; bottom:0; left:0; right:0; height:65%; background:linear-gradient(to top, rgba(15,23,42,0.85) 0%, rgba(15,23,42,0.4) 60%, transparent 100%); pointer-events:none;"></div>
+                </div>
+                <div class="attraction-body">
+                    <div>
+                        <h3 class="attraction-title" style="font-family:'Outfit',sans-serif; font-size:1.25rem; font-weight:800; color:#0f172a; margin-bottom:0.45rem; line-height:1.3;">Illuminated Night Swimming Experience</h3>
+                        <div class="attraction-meta" style="display:flex; flex-wrap:wrap; gap:0.6rem; font-size:0.82rem; color:#0284c7; margin-bottom:0.75rem; font-weight:700;">
+                            <span style="background:#e0f2fe; padding:0.25rem 0.65rem; border-radius:20px;">Night Shift (7 PM – 4 AM)</span>
+                            <span style="background:#f1f5f9; color:#475569; padding:0.25rem 0.65rem; border-radius:20px;">400+ Swimmers</span>
+                        </div>
+                        <p class="attraction-desc" style="font-size:0.88rem; color:#475569; line-height:1.55; margin-bottom:1.35rem;">Experience Coco Valley when the sun goes down! Underwater multi-color LED lighting illuminates the pools, accompanied by soothing music and cool poolside breezes under the stars.</p>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%; font-size:0.92rem; font-weight:700; border-radius:12px; padding:0.8rem 1rem; display:flex; align-items:center; justify-content:center; gap:0.4rem; box-shadow:0 4px 14px rgba(2, 132, 199, 0.35);" onclick="CustomerApp.openBookingModal('Night Swim Pass')">
+                        Book Night Swim Pass
+                    </button>
+                </div>
+            </div>
+
+            <!-- 4. Kiddie Splash Kingdom -->
+            <div class="attraction-card">
+                <div class="attraction-banner">
+                    <img src="assets/images/kiddie_splash.jpg" alt="Kiddie Mushroom Splash Kingdom" class="attraction-img" onerror="this.onerror=null; this.src='assets/images/kiddie_splash.jpg';">
+                    <span class="attraction-badge badge-open">Open</span>
+                    <div style="position:absolute; bottom:0; left:0; right:0; height:65%; background:linear-gradient(to top, rgba(15,23,42,0.85) 0%, rgba(15,23,42,0.4) 60%, transparent 100%); pointer-events:none;"></div>
+                </div>
+                <div class="attraction-body">
+                    <div>
+                        <h3 class="attraction-title" style="font-family:'Outfit',sans-serif; font-size:1.25rem; font-weight:800; color:#0f172a; margin-bottom:0.45rem; line-height:1.3;">Kiddie Mushroom Splash Kingdom</h3>
+                        <div class="attraction-meta" style="display:flex; flex-wrap:wrap; gap:0.6rem; font-size:0.82rem; color:#0284c7; margin-bottom:0.75rem; font-weight:700;">
+                            <span style="background:#e0f2fe; padding:0.25rem 0.65rem; border-radius:20px;">Kids Splash Playground</span>
+                            <span style="background:#f1f5f9; color:#475569; padding:0.25rem 0.65rem; border-radius:20px;">200 Kids & Families</span>
+                        </div>
+                        <p class="attraction-desc" style="font-size:0.88rem; color:#475569; line-height:1.55; margin-bottom:1.35rem;">A safe zero-depth and shallow splash pool playground featuring giant mushroom water umbrella showers, mini rainbow slides, water spray jets, and colorful lollipop garden decor.</p>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%; font-size:0.92rem; font-weight:700; border-radius:12px; padding:0.8rem 1rem; display:flex; align-items:center; justify-content:center; gap:0.4rem; box-shadow:0 4px 14px rgba(2, 132, 199, 0.35);" onclick="CustomerApp.openBookingModal('Day Swim Pass')">
+                        Book Family Passes
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real Park Gallery Showcase -->
+    <section class="section" id="gallery" style="background:#f8fafc; border-top:1px solid #e2e8f0;">
+        <div class="section-header">
+            <span class="section-tag">REAL WATERPARK EXPERIENCE</span>
+            <h2 class="section-title">Explore Coco Valley Richnez Waterpark</h2>
+            <p class="section-description">
+                Take a look at our actual pools, giant slides, night illuminations, cottages, gazebos, and air-conditioned room accommodations!
+            </p>
+        </div>
+
+        <!-- Gallery Filter Pills -->
+        <div style="display:flex; justify-content:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:2rem;">
+            <button type="button" class="btn btn-sm btn-primary gallery-filter-btn active" onclick="filterGalleryItems('all', this)" style="border-radius:30px; padding:0.5rem 1.15rem; font-weight:700;">
+                All Facilities (10)
+            </button>
+            <button type="button" class="btn btn-sm btn-outline gallery-filter-btn" onclick="filterGalleryItems('attractions', this)" style="border-radius:30px; padding:0.5rem 1.15rem; font-weight:700;">
+                Pools &amp; Slides
+            </button>
+            <button type="button" class="btn btn-sm btn-outline gallery-filter-btn" onclick="filterGalleryItems('cottages', this)" style="border-radius:30px; padding:0.5rem 1.15rem; font-weight:700;">
+                Cottages &amp; Gazebos
+            </button>
+            <button type="button" class="btn btn-sm btn-outline gallery-filter-btn" onclick="filterGalleryItems('rooms', this)" style="border-radius:30px; padding:0.5rem 1.15rem; font-weight:700;">
+                Aircon Veranda &amp; Rooms
+            </button>
+        </div>
+
+        <div class="gallery-grid" id="parkGalleryGrid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap:1.5rem;">
+            <!-- Gallery Item 1: Slides -->
+            <div class="gallery-card" data-gallery-cat="attractions" onclick="CustomerApp.openBookingModal('Day Swim Pass')" style="cursor:pointer;">
+                <div class="gallery-img-wrapper">
+                    <img src="assets/images/slides.jpg" alt="Aqua Cyclone Water Slides" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">ATTRACTION</span>
+                        <h4>Aqua Cyclone Water Slides</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 2: Night Swim -->
+            <div class="gallery-card" data-gallery-cat="attractions" onclick="CustomerApp.openBookingModal('Night Swim Pass')" style="cursor:pointer;">
+                <div class="gallery-img-wrapper">
+                    <img src="assets/images/night_view.jpg" alt="Illuminated Night Swim Aerial View" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">NIGHT SWIM</span>
+                        <h4>Illuminated Aerial Night View</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 3: Lazy River -->
+            <div class="gallery-card" data-gallery-cat="attractions" onclick="CustomerApp.openBookingModal('Day Swim Pass')" style="cursor:pointer;">
+                <div class="gallery-img-wrapper">
+                    <img src="assets/images/lazy_river.jpg" alt="Lazy River & Splash Kingdom" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">LAZY RIVER</span>
+                        <h4>Lazy River &amp; Kids Splash Zone</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 4: VIP Poolside Villas & Rooms -->
+            <div class="gallery-card" data-gallery-cat="rooms" onclick="CustomerApp.openBookingModal('Family Room')" style="cursor:pointer;">
+                <div class="gallery-img-wrapper">
+                    <img src="assets/images/cabanas.jpg" alt="VIP Poolside Villas & Aircon Rooms" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">AIRCON ROOMS • FREE ENTRANCE</span>
+                        <h4>VIP Poolside Villas &amp; Rooms</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 5: Veranda w/ Aircon -->
+            <div class="gallery-card" data-gallery-cat="cottages rooms" onclick="CustomerApp.openBookingModal('Veranda (w/ AC)')" style="cursor:pointer;">
+                <div class="gallery-img-wrapper">
+                    <img src="assets/images/cottage_veranda_ac.jpg" alt="Veranda w/ Aircon (25 PAX - P3,500)" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">25 PAX • ₱3,500</span>
+                        <h4>Veranda w/ Aircon (2nd Flr)</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 6: Cavana (NEW) -->
+            <div class="gallery-card" data-gallery-cat="cottages" onclick="CustomerApp.openBookingModal('Cavana')" style="cursor:pointer;">
+                <div class="gallery-img-wrapper">
+                    <img src="assets/images/cottage_cavana.jpg" alt="Cavana VIP Cabana (25 PAX - P2,000)" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">25 PAX • ₱2,000</span>
+                        <h4>Cavana (VIP Cabana)</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 7: Big Lane -->
+            <div class="gallery-card" data-gallery-cat="cottages" onclick="CustomerApp.openBookingModal('Big Lane')" style="cursor:pointer;">
+                <div class="gallery-img-wrapper">
+                    <img src="assets/images/cottage_big_lane.jpg" alt="Big Lane (25 PAX - P1,800)" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">25 PAX • ₱1,800</span>
+                        <h4>Big Lane</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 8: Big Gazebo -->
+            <div class="gallery-card" data-gallery-cat="cottages" onclick="CustomerApp.openBookingModal('Big Gazebo')" style="cursor:pointer;">
+                <div class="gallery-img-wrapper">
+                    <img src="assets/images/cottage_big_gazebo.jpg" alt="Big Gazebo (20 PAX - P1,500)" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">20 PAX • ₱1,500</span>
+                        <h4>Big Gazebo</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 9: Small Gazebo -->
+            <div class="gallery-card" data-gallery-cat="cottages" onclick="CustomerApp.openBookingModal('Small Gazebo')" style="cursor:pointer;">
+                <div class="gallery-img-wrapper">
+                    <img src="assets/images/cottage_small_gazebo.jpg" alt="Small Gazebo (15 PAX - P1,200)" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">15 PAX • ₱1,200</span>
+                        <h4>Small Gazebo</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 10: Small Cottage -->
+            <div class="gallery-card" data-gallery-cat="cottages" onclick="CustomerApp.openBookingModal('Small Cottage')" style="cursor:pointer;">
+                <div class="gallery-img-wrapper">
+                    <img src="assets/images/cottage_small_cottage.jpg" alt="Small Cottage (10 PAX - P1,000)" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">10 PAX • ₱1,000</span>
+                        <h4>Small Cottage</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+        function filterGalleryItems(category, btnEl) {
+            document.querySelectorAll('.gallery-filter-btn').forEach(function(b) {
+                b.classList.remove('active', 'btn-primary');
+                b.classList.add('btn-outline');
+            });
+            if (btnEl) {
+                btnEl.classList.remove('btn-outline');
+                btnEl.classList.add('active', 'btn-primary');
+            }
+            document.querySelectorAll('#parkGalleryGrid .gallery-card').forEach(function(card) {
+                var cats = (card.getAttribute('data-gallery-cat') || '').split(/\s+/);
+                if (category === 'all' || cats.indexOf(category) !== -1) {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+        </script>
+    </section>
+
+    <!-- Passes & Rates Pricing Section -->
+    <section class="section" id="rates" style="background:#f8fafc; border-top:1px solid #e2e8f0; border-bottom:1px solid #e2e8f0;">
+        <div class="section-header">
+            <span class="section-tag">OFFICIAL 2026 RATES & PACKAGES</span>
+            <h2 class="section-title">Waterpark Entrance, Cottages & Room Stays</h2>
+            <p class="section-description">
+                Official, transparent price list for Coco Valley Richnez Water Park. All room accommodations include FREE waterpark entrance!
+            </p>
+        </div>
+
+        <!-- Rates Category Switcher Tabs -->
+        <div class="rate-tabs-container" style="display:flex; justify-content:center; gap:0.5rem; flex-wrap:wrap; margin-bottom:2.5rem;">
+            <button type="button" class="btn btn-sm btn-primary rate-tab-btn active" data-tab="all" onclick="CustomerApp.switchRateCategory('all', this)" style="border-radius:30px; padding:0.6rem 1.25rem; font-weight:700;">
+                All Rates
+            </button>
+            <button type="button" class="btn btn-sm btn-outline rate-tab-btn" data-tab="entrance" onclick="CustomerApp.switchRateCategory('entrance', this)" style="border-radius:30px; padding:0.6rem 1.25rem; font-weight:700;">
+                Entrance Rates
+            </button>
+            <button type="button" class="btn btn-sm btn-outline rate-tab-btn" data-tab="cottages" onclick="CustomerApp.switchRateCategory('cottages', this)" style="border-radius:30px; padding:0.6rem 1.25rem; font-weight:700;">
+                Cottages & Gazebos
+            </button>
+            <button type="button" class="btn btn-sm btn-outline rate-tab-btn" data-tab="rooms" onclick="CustomerApp.switchRateCategory('rooms', this)" style="border-radius:30px; padding:0.6rem 1.25rem; font-weight:700;">
+                Aircon Rooms (Free Entrance)
+            </button>
+            <button type="button" class="btn btn-sm btn-outline rate-tab-btn" data-tab="corkages" onclick="CustomerApp.switchRateCategory('corkages', this)" style="border-radius:30px; padding:0.6rem 1.25rem; font-weight:700;">
+                Corkages & Rules
+            </button>
+        </div>
+
+        <!-- 1. ENTRANCE RATES SECTION -->
+        <div class="rate-category-section" id="rateSectionEntrance" style="margin-bottom:3rem;">
+            <div class="rates-table-card" style="background:#fff; border-radius:20px; border:1px solid #e2e8f0; box-shadow:0 8px 30px rgba(0,0,0,0.04);">
+                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1.5rem; border-bottom:1px solid #f1f5f9; padding-bottom:1rem;">
+                    <div>
+                        <h3 style="margin:0; font-size:1.35rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800; display:flex; align-items:center; gap:0.5rem;">
+                            Park Entrance Admission Rates
+                        </h3>
+                        <p style="margin:0.25rem 0 0; font-size:0.88rem; color:#64748b;">
+                            All-access admission to swimming pools, water slides, lazy river, and kiddie splash zone.
+                        </p>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:0.6rem;">
+                                                    <span style="background:#dcfce7; color:#166534; font-size:0.8rem; font-weight:700; padding:0.35rem 0.85rem; border-radius:30px; border:1px solid #bbf7d0;">
+                                Regular Rates Active
+                            </span>
+                                            </div>
+                </div>
+
+                <!-- Schedule Rates Comparison Table -->
+                <div class="table-responsive-wrapper" style="overflow-x:auto; -webkit-overflow-scrolling:touch; margin-bottom:1.5rem;">
+                    <table style="width:100%; border-collapse:collapse; text-align:left;">
+                        <thead>
+                            <tr style="background:#f8fafc; border-bottom:2px solid #e2e8f0;">
+                                <th style="padding:1rem 1.25rem; font-size:0.85rem; color:#475569; text-transform:uppercase; font-weight:800;">Day Schedule</th>
+                                                                <th style="padding:1rem 1.25rem; font-size:0.85rem; color:#0284c7; text-transform:uppercase; font-weight:800; background:#e0f2fe;">
+                                    REGULAR ADMISSION
+                                </th>
+                                <th style="padding:1rem 1.25rem; font-size:0.85rem; color:#475569; text-transform:uppercase; font-weight:800; text-align:right;">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom:1px solid #f1f5f9;">
+                                <td style="padding:1.15rem 1.25rem;">
+                                    <strong style="color:#0f172a; font-size:1.05rem;">Monday – Thursday</strong>
+                                    <div style="font-size:0.8rem; color:#64748b;">Weekday Shift (Day: 7am–5pm / Night: 7pm–5am)</div>
+                                </td>
+                                                                <td style="padding:1.15rem 1.25rem; font-weight:800; font-size:1.35rem; color:#0284c7; background:#f0f9ff;">₱230 <span style="font-size:0.8rem; font-weight:normal; color:#64748b;">/ pax</span></td>
+                                <td style="padding:1.15rem 1.25rem; text-align:right;">
+                                    <button class="btn btn-sm btn-primary" onclick="CustomerApp.openBookingModal('Day Swim Pass')">Book Weekday</button>
+                                </td>
+                            </tr>
+                            <tr style="border-bottom:1px solid #f1f5f9;">
+                                <td style="padding:1.15rem 1.25rem;">
+                                    <strong style="color:#0f172a; font-size:1.05rem;">Friday – Sunday</strong>
+                                    <div style="font-size:0.8rem; color:#64748b;">Weekend Shift (Day: 7am–5pm / Night: 7pm–5am)</div>
+                                </td>
+                                                                <td style="padding:1.15rem 1.25rem; font-weight:800; font-size:1.35rem; color:#0284c7; background:#f0f9ff;">₱250 <span style="font-size:0.8rem; font-weight:normal; color:#64748b;">/ pax</span></td>
+                                <td style="padding:1.15rem 1.25rem; text-align:right;">
+                                    <button class="btn btn-sm btn-primary" onclick="CustomerApp.openBookingModal('Day Swim Pass')">Book Weekend</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding:1.15rem 1.25rem;">
+                                    <strong style="color:#0f172a; font-size:1.05rem;">Public Holidays</strong>
+                                    <div style="font-size:0.8rem; color:#64748b;">National &amp; Local Holidays</div>
+                                </td>
+                                                                <td style="padding:1.15rem 1.25rem; font-weight:800; font-size:1.35rem; color:#0284c7; background:#f0f9ff;">₱250 <span style="font-size:0.8rem; font-weight:normal; color:#64748b;">/ pax</span></td>
+                                <td style="padding:1.15rem 1.25rem; text-align:right;">
+                                    <button class="btn btn-sm btn-primary" onclick="CustomerApp.openBookingModal('Day Swim Pass')">Book Holiday</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Special Policies Bar -->
+                <div class="policies-bar-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap:1rem;">
+                    <div style="background:#fef3c7; border:1px solid #fde68a; border-radius:12px; padding:0.9rem 1.25rem;">
+                        <div>
+                            <strong style="color:#92400e; font-size:0.92rem; display:block;">Senior &amp; PWD Discount</strong>
+                            <span style="font-size:0.8rem; color:#78350f;">20% Discount (with valid ID)</span>
+                        </div>
+                    </div>
+                    <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-radius:12px; padding:0.9rem 1.25rem;">
+                        <div>
+                            <strong style="color:#065f46; font-size:0.92rem; display:block;">Children Below 3 Feet</strong>
+                            <span style="font-size:0.8rem; color:#047857; font-weight:600;">Free Entrance</span>
+                        </div>
+                    </div>
+                    <div style="background:#fef2f2; border:1px solid #fecaca; border-radius:12px; padding:0.9rem 1.25rem;">
+                        <div>
+                            <strong style="color:#991b1b; font-size:0.92rem; display:block;">Minors Policy</strong>
+                            <span style="font-size:0.8rem; color:#b91c1c;">Adult guardian required (17 years old &amp; below)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. COTTAGES SECTION -->
+        <div class="rate-category-section" id="rateSectionCottages" style="margin-bottom:3rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1.5rem;">
+                <div>
+                    <h3 style="margin:0; font-size:1.4rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800; display:flex; align-items:center; gap:0.5rem;">
+                        Cottages &amp; Gazebo Rentals
+                    </h3>
+                    <p style="margin:0.25rem 0 0; font-size:0.88rem; color:#64748b;">
+                        Private poolside cottages and gazebos for day and night shifts.
+                    </p>
+                </div>
+                <span style="font-size:0.85rem; color:#0284c7; font-weight:700; background:#e0f2fe; padding:0.35rem 0.85rem; border-radius:20px;">
+                    30 Cottages Available • Max 485 Pax Capacity
+                </span>
+            </div>
+
+                        <div class="cottages-showcase-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:1.25rem;">
+                <!-- Small Cottage -->
+                <div style="background:#fff; border-radius:16px; padding:1.25rem; border:1.5px solid #e2e8f0; box-shadow:0 4px 15px rgba(0,0,0,0.03); display:flex; flex-direction:column; justify-content:space-between;">
+                    <div>
+                        <div style="width:100%; height:155px; border-radius:12px; overflow:hidden; margin-bottom:0.9rem; background:#f1f5f9; position:relative;">
+                            <img src="assets/images/cottage_small_cottage.jpg" alt="Small Cottage" style="width:100%; height:100%; object-fit:cover; display:block;">
+                            <span style="position:absolute; top:10px; left:10px; background:rgba(15,23,42,0.82); color:#fff; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px; backdrop-filter:blur(4px);">10 PAX</span>
+                        </div>
+                        <h4 style="margin:0 0 0.4rem; font-size:1.2rem; color:#0f172a;">Small Cottage</h4>
+                        <p style="font-size:0.82rem; color:#64748b; margin:0 0 1rem; line-height:1.45;">Native nipa cottage with dining table and bench seating.</p>
+                                            </div>
+                    <div>
+                        <div style="font-size:1.6rem; font-weight:800; color:#0284c7; font-family:'Outfit',sans-serif; margin-bottom:0.75rem;">₱1,000 <span style="font-size:0.8rem; font-weight:normal; color:#64748b; font-variant-ligatures:none;">per shift</span></div>
+                        <button class="btn btn-outline" style="width:100%;" onclick="CustomerApp.openBookingModal('Small Cottage')">Book Small Cottage</button>
+                    </div>
+                </div>
+
+                <!-- Small Gazebo -->
+                <div style="background:#fff; border-radius:16px; padding:1.25rem; border:1.5px solid #e2e8f0; box-shadow:0 4px 15px rgba(0,0,0,0.03); display:flex; flex-direction:column; justify-content:space-between;">
+                    <div>
+                        <div style="width:100%; height:155px; border-radius:12px; overflow:hidden; margin-bottom:0.9rem; background:#f1f5f9; position:relative;">
+                            <img src="assets/images/cottage_small_gazebo.jpg" alt="Small Gazebo" style="width:100%; height:100%; object-fit:cover; display:block;">
+                            <span style="position:absolute; top:10px; left:10px; background:rgba(15,23,42,0.82); color:#fff; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px; backdrop-filter:blur(4px);">15 PAX</span>
+                        </div>
+                        <h4 style="margin:0 0 0.4rem; font-size:1.2rem; color:#0f172a;">Small Gazebo</h4>
+                        <p style="font-size:0.82rem; color:#64748b; margin:0 0 1rem; line-height:1.45;">Open-air poolside gazebo with elevated wooden deck.</p>
+                                            </div>
+                    <div>
+                        <div style="font-size:1.6rem; font-weight:800; color:#0284c7; font-family:'Outfit',sans-serif; margin-bottom:0.75rem;">₱1,200 <span style="font-size:0.8rem; font-weight:normal; color:#64748b; font-variant-ligatures:none;">per shift</span></div>
+                        <button class="btn btn-outline" style="width:100%;" onclick="CustomerApp.openBookingModal('Small Gazebo')">Book Small Gazebo</button>
+                    </div>
+                </div>
+
+                <!-- Valley -->
+                <div style="background:#fff; border-radius:16px; padding:1.25rem; border:1.5px solid #e2e8f0; box-shadow:0 4px 15px rgba(0,0,0,0.03); display:flex; flex-direction:column; justify-content:space-between;">
+                    <div>
+                        <div style="width:100%; height:155px; border-radius:12px; overflow:hidden; margin-bottom:0.9rem; background:#f1f5f9; position:relative;">
+                            <img src="assets/images/cottage_small_gazebo.jpg" alt="Valley Cottage" style="width:100%; height:100%; object-fit:cover; display:block;">
+                            <span style="position:absolute; top:10px; left:10px; background:rgba(15,23,42,0.82); color:#fff; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px; backdrop-filter:blur(4px);">15 PAX</span>
+                        </div>
+                        <h4 style="margin:0 0 0.4rem; font-size:1.2rem; color:#0f172a;">Valley Cottage</h4>
+                        <p style="font-size:0.82rem; color:#64748b; margin:0 0 1rem; line-height:1.45;">Shaded garden cottage near the lazy river.</p>
+                                            </div>
+                    <div>
+                        <div style="font-size:1.6rem; font-weight:800; color:#0284c7; font-family:'Outfit',sans-serif; margin-bottom:0.75rem;">₱1,200 <span style="font-size:0.8rem; font-weight:normal; color:#64748b; font-variant-ligatures:none;">per shift</span></div>
+                        <button class="btn btn-outline" style="width:100%;" onclick="CustomerApp.openBookingModal('Valley')">Book Valley</button>
+                    </div>
+                </div>
+
+                <!-- Big Gazebo -->
+                <div style="background:#fff; border-radius:16px; padding:1.25rem; border:1.5px solid #e2e8f0; box-shadow:0 4px 15px rgba(0,0,0,0.03); display:flex; flex-direction:column; justify-content:space-between;">
+                    <div>
+                        <div style="width:100%; height:155px; border-radius:12px; overflow:hidden; margin-bottom:0.9rem; background:#f1f5f9; position:relative;">
+                            <img src="assets/images/cottage_big_gazebo.jpg" alt="Big Gazebo" style="width:100%; height:100%; object-fit:cover; display:block;">
+                            <span style="position:absolute; top:10px; left:10px; background:rgba(15,23,42,0.82); color:#fff; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px; backdrop-filter:blur(4px);">20 PAX</span>
+                        </div>
+                        <h4 style="margin:0 0 0.4rem; font-size:1.2rem; color:#0f172a;">Big Gazebo</h4>
+                        <p style="font-size:0.82rem; color:#64748b; margin:0 0 1rem; line-height:1.45;">Spacious poolside pavilion for families and group gatherings.</p>
+                                            </div>
+                    <div>
+                        <div style="font-size:1.6rem; font-weight:800; color:#0284c7; font-family:'Outfit',sans-serif; margin-bottom:0.75rem;">₱1,500 <span style="font-size:0.8rem; font-weight:normal; color:#64748b; font-variant-ligatures:none;">per shift</span></div>
+                        <button class="btn btn-outline" style="width:100%;" onclick="CustomerApp.openBookingModal('Big Gazebo')">Book Big Gazebo</button>
+                    </div>
+                </div>
+
+                <!-- Big Lane -->
+                <div style="background:#fff; border-radius:16px; padding:1.25rem; border:1.5px solid #e2e8f0; box-shadow:0 4px 15px rgba(0,0,0,0.03); display:flex; flex-direction:column; justify-content:space-between;">
+                    <div>
+                        <div style="width:100%; height:155px; border-radius:12px; overflow:hidden; margin-bottom:0.9rem; background:#f1f5f9; position:relative;">
+                            <img src="assets/images/cottage_big_lane.jpg" alt="Big Lane" style="width:100%; height:100%; object-fit:cover; display:block;">
+                            <span style="position:absolute; top:10px; left:10px; background:rgba(15,23,42,0.82); color:#fff; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px; backdrop-filter:blur(4px);">25 PAX</span>
+                        </div>
+                        <h4 style="margin:0 0 0.4rem; font-size:1.2rem; color:#0f172a;">Big Lane</h4>
+                        <p style="font-size:0.82rem; color:#64748b; margin:0 0 1rem; line-height:1.45;">Poolside veranda with direct main pool access.</p>
+                                            </div>
+                    <div>
+                        <div style="font-size:1.6rem; font-weight:800; color:#0284c7; font-family:'Outfit',sans-serif; margin-bottom:0.75rem;">₱1,800 <span style="font-size:0.8rem; font-weight:normal; color:#64748b; font-variant-ligatures:none;">per shift</span></div>
+                        <button class="btn btn-outline" style="width:100%;" onclick="CustomerApp.openBookingModal('Big Lane')">Book Big Lane</button>
+                    </div>
+                </div>
+
+                <!-- Cavana (Cabana) -->
+                <div style="background:#fff; border-radius:16px; padding:1.25rem; border:1.5px solid #e2e8f0; box-shadow:0 4px 15px rgba(0,0,0,0.03); display:flex; flex-direction:column; justify-content:space-between;">
+                    <div>
+                        <div style="width:100%; height:155px; border-radius:12px; overflow:hidden; margin-bottom:0.9rem; background:#f1f5f9; position:relative;">
+                            <img src="assets/images/cottage_cavana.jpg" alt="Cavana (VIP Cabana)" style="width:100%; height:100%; object-fit:cover; display:block;">
+                            <span style="position:absolute; top:10px; left:10px; background:rgba(15,23,42,0.82); color:#fff; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px; backdrop-filter:blur(4px);">25 PAX</span>
+                        </div>
+                        <h4 style="margin:0 0 0.4rem; font-size:1.2rem; color:#0f172a;">Cavana (VIP Cabana)</h4>
+                        <p style="font-size:0.82rem; color:#64748b; margin:0 0 1rem; line-height:1.45;">Private VIP cabana with spacious lounging deck.</p>
+                                            </div>
+                    <div>
+                        <div style="font-size:1.6rem; font-weight:800; color:#0284c7; font-family:'Outfit',sans-serif; margin-bottom:0.75rem;">₱2,000 <span style="font-size:0.8rem; font-weight:normal; color:#64748b; font-variant-ligatures:none;">per shift</span></div>
+                        <button class="btn btn-outline" style="width:100%;" onclick="CustomerApp.openBookingModal('Cavana')">Book Cavana</button>
+                    </div>
+                </div>
+
+                <!-- Veranda (w/ AC) -->
+                <div style="background:#fff; border-radius:16px; padding:1.25rem; border:2px solid #0284c7; box-shadow:0 8px 24px rgba(2,132,199,0.12); display:flex; flex-direction:column; justify-content:space-between; position:relative;">
+                    <span style="position:absolute; top:-12px; right:16px; background:#0284c7; color:#fff; font-size:0.7rem; font-weight:800; padding:0.25rem 0.75rem; border-radius:20px; text-transform:uppercase; z-index:2;">AIR-CONDITIONED</span>
+                    <div>
+                        <div style="width:100%; height:155px; border-radius:12px; overflow:hidden; margin-bottom:0.9rem; background:#f1f5f9; position:relative;">
+                            <img src="assets/images/cottage_veranda_ac.jpg" alt="Veranda (with AC)" style="width:100%; height:100%; object-fit:cover; display:block;">
+                            <span style="position:absolute; top:10px; left:10px; background:rgba(2,132,199,0.9); color:#fff; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px; backdrop-filter:blur(4px);">25 PAX</span>
+                        </div>
+                        <h4 style="margin:0 0 0.4rem; font-size:1.2rem; color:#0f172a;">Veranda (with AC)</h4>
+                        <p style="font-size:0.82rem; color:#64748b; margin:0 0 1rem; line-height:1.45;">Enclosed air-conditioned 2nd-floor lounge with panoramic pool view.</p>
+                                            </div>
+                    <div>
+                        <div style="font-size:1.6rem; font-weight:800; color:#0284c7; font-family:'Outfit',sans-serif; margin-bottom:0.75rem;">₱3,500 <span style="font-size:0.8rem; font-weight:normal; color:#64748b; font-variant-ligatures:none;">per shift</span></div>
+                        <button class="btn btn-primary" style="width:100%;" onclick="CustomerApp.openBookingModal('Veranda (w/ AC)')">Book Veranda w/ AC</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. ROOMS (OVERNIGHT & 10HR STAYS) -->
+        <div class="rate-category-section" id="rateSectionRooms" style="margin-bottom:3rem;">
+            <!-- Free Entrance Promo Highlight -->
+            <div style="background:linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color:#fff; border-radius:20px; padding:1.5rem 2rem; margin-bottom:1.5rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+                <div>
+                    <h3 style="margin:0; font-size:1.35rem; font-weight:800; font-family:'Outfit',sans-serif;">ROOM ACCOMMODATIONS INCLUDE FREE ENTRANCE</h3>
+                    <p style="margin:0.2rem 0 0; font-size:0.9rem; opacity:0.95;">All room stays include complimentary waterpark admission for registered guests.</p>
+                </div>
+                <span style="background:rgba(255,255,255,0.25); border:1px solid rgba(255,255,255,0.4); padding:0.4rem 1rem; border-radius:30px; font-weight:800; font-size:0.82rem; text-transform:uppercase;">
+                    10 ROOMS AVAILABLE • 10 HRS / 22 HRS STAYS
+                </span>
+            </div>
+
+            <div class="rooms-showcase-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1.5rem;">
+                <!-- Standard Room -->
+                <div style="background:#fff; border-radius:18px; padding:1.5rem; border:1.5px solid #e2e8f0; box-shadow:0 4px 18px rgba(0,0,0,0.04); display:flex; flex-direction:column; justify-content:space-between;">
+                    <div>
+                        <div style="width:100%; height:165px; border-radius:12px; overflow:hidden; margin-bottom:0.95rem; background:#f1f5f9; position:relative;">
+                            <img src="assets/images/cabanas.jpg" alt="Standard Room" style="width:100%; height:100%; object-fit:cover; display:block;">
+                            <span style="position:absolute; top:10px; left:10px; background:rgba(15,23,42,0.82); color:#fff; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px; backdrop-filter:blur(4px);">2 PAX • FREE ENTRANCE</span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+                            <span style="font-weight:800; font-size:1.25rem; color:#0f172a; font-family:'Outfit',sans-serif;">Standard Room</span>
+                            <span style="background:#e0f2fe; color:#0284c7; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px;">2 PAX</span>
+                        </div>
+                        <p style="font-size:0.85rem; color:#64748b; margin-bottom:0.75rem;">Air-conditioned room with queen bed, private bath, and cable TV. Includes 2 free entrance passes.</p>
+                                                <div style="background:#f8fafc; border-radius:12px; padding:1rem; margin:1rem 0 1.25rem; border:1px solid #e2e8f0;">
+                            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem; padding-bottom:0.5rem; border-bottom:1px dashed #cbd5e1;">
+                                <span style="font-size:0.85rem; font-weight:700; color:#334155;">10 Hours Stay</span>
+                                <strong style="font-size:1.2rem; color:#0284c7;">₱2,000</strong>
+                            </div>
+                            <div style="display:flex; justify-content:space-between; align-items:center;">
+                                <span style="font-size:0.85rem; font-weight:700; color:#334155;">22 Hours (Overnight)</span>
+                                <strong style="font-size:1.2rem; color:#0284c7;">₱3,500</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%;" onclick="CustomerApp.openBookingModal('Standard Room')">Book Standard Room</button>
+                </div>
+
+                <!-- Family Room -->
+                <div style="background:linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%); border-radius:18px; padding:1.5rem; border:2px solid #0284c7; box-shadow:0 8px 25px rgba(2,132,199,0.12); display:flex; flex-direction:column; justify-content:space-between; position:relative;">
+                    <span style="position:absolute; top:-11px; right:20px; background:#0284c7; color:#fff; font-size:0.65rem; font-weight:800; padding:0.2rem 0.7rem; border-radius:12px; text-transform:uppercase; letter-spacing:0.05em; z-index:2;">Recommended</span>
+                    <div>
+                        <div style="width:100%; height:165px; border-radius:12px; overflow:hidden; margin-bottom:0.95rem; background:#f1f5f9; position:relative;">
+                            <img src="assets/images/cabanas.jpg" alt="Family Room" style="width:100%; height:100%; object-fit:cover; display:block;">
+                            <span style="position:absolute; top:10px; left:10px; background:rgba(2,132,199,0.9); color:#fff; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px; backdrop-filter:blur(4px);">4–10 PAX • 4 FREE PASSES</span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+                            <span style="font-weight:800; font-size:1.25rem; color:#0f172a; font-family:'Outfit',sans-serif;">Family Room</span>
+                            <span style="background:#0284c7; color:#fff; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px;">4–10 PAX</span>
+                        </div>
+                        <p style="font-size:0.85rem; color:#475569; margin-bottom:0.75rem;">Air-conditioned suite with 2 double beds, private bath, and minibar. Includes 4 free entrance passes.</p>
+                                                <div style="background:#ffffff; border-radius:12px; padding:1rem; margin:1rem 0 1.25rem; border:1px solid #bae6fd;">
+                            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem; padding-bottom:0.5rem; border-bottom:1px dashed #bae6fd;">
+                                <span style="font-size:0.85rem; font-weight:700; color:#0369a1;">10 Hours Stay</span>
+                                <strong style="font-size:1.2rem; color:#0284c7;">₱3,500</strong>
+                            </div>
+                            <div style="display:flex; justify-content:space-between; align-items:center;">
+                                <span style="font-size:0.85rem; font-weight:700; color:#0369a1;">22 Hours (Overnight)</span>
+                                <strong style="font-size:1.2rem; color:#0284c7;">₱5,000</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%;" onclick="CustomerApp.openBookingModal('Family Room')">Book Family Room</button>
+                </div>
+
+                <!-- Barkada Room -->
+                <div style="background:#fff; border-radius:18px; padding:1.5rem; border:1.5px solid #e2e8f0; box-shadow:0 4px 18px rgba(0,0,0,0.04); display:flex; flex-direction:column; justify-content:space-between;">
+                    <div>
+                        <div style="width:100%; height:165px; border-radius:12px; overflow:hidden; margin-bottom:0.95rem; background:#f1f5f9; position:relative;">
+                            <img src="assets/images/cottage_veranda_ac.jpg" alt="Barkada Room" style="width:100%; height:100%; object-fit:cover; display:block;">
+                            <span style="position:absolute; top:10px; left:10px; background:rgba(15,23,42,0.82); color:#fff; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px; backdrop-filter:blur(4px);">12–20 PAX • 12 FREE PASSES</span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+                            <span style="font-weight:800; font-size:1.25rem; color:#0f172a; font-family:'Outfit',sans-serif;">Barkada Room</span>
+                            <span style="background:#e0f2fe; color:#0284c7; font-weight:800; font-size:0.75rem; padding:0.25rem 0.7rem; border-radius:20px;">12–20 PAX</span>
+                        </div>
+                        <p style="font-size:0.85rem; color:#64748b; margin-bottom:0.75rem;">Spacious air-conditioned group villa with private bath. Includes 12 free entrance passes.</p>
+                                                <div style="background:#f8fafc; border-radius:12px; padding:1rem; margin:1rem 0 1.25rem; border:1px solid #e2e8f0;">
+                            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem; padding-bottom:0.5rem; border-bottom:1px dashed #cbd5e1;">
+                                <span style="font-size:0.85rem; font-weight:700; color:#334155;">10 Hours Stay</span>
+                                <strong style="font-size:1.2rem; color:#0284c7;">₱12,000</strong>
+                            </div>
+                            <div style="display:flex; justify-content:space-between; align-items:center;">
+                                <span style="font-size:0.85rem; font-weight:700; color:#334155;">22 Hours (Overnight)</span>
+                                <strong style="font-size:1.2rem; color:#0284c7;">₱20,000</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%;" onclick="CustomerApp.openBookingModal('Barkada Room')">Book Barkada Room</button>
+                </div>
+            </div>
+
+            <!-- Room Policies Box -->
+            <div style="margin-top:1.5rem; background:#fff; border-radius:14px; padding:1.25rem 1.75rem; border:1px dashed #cbd5e1; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+                <div style="display:flex; align-items:center; gap:0.6rem; font-size:0.88rem; color:#334155;">
+                    <strong>Security Deposit:</strong> ₱1,000 (refundable upon checkout)
+                </div>
+                <div style="display:flex; align-items:center; gap:0.6rem; font-size:0.88rem; color:#334155;">
+                    <strong>10HRS Schedule:</strong> Day 7am–5pm &bull; Night 7pm–5am
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. CORKAGES & APPLIANCE FEES -->
+        <div class="rate-category-section" id="rateSectionCorkages" style="margin-bottom:3rem;">
+            <div style="background:#fff; border-radius:20px; padding:2rem 2.5rem; border:1px solid #e2e8f0; box-shadow:0 8px 30px rgba(0,0,0,0.04);">
+                <div style="margin-bottom:1.5rem; border-bottom:1px solid #f1f5f9; padding-bottom:1rem;">
+                    <h3 style="margin:0; font-size:1.35rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800; display:flex; align-items:center; gap:0.5rem;">
+                        Corkage Fees & Outside Item Regulations
+                    </h3>
+                    <p style="margin:0.25rem 0 0; font-size:0.88rem; color:#64748b;">
+                        Guests bringing outside cooking appliances and beverages are subject to the following standard corkage fees.
+                    </p>
+                </div>
+
+                <div class="corkage-showcase-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap:2rem;">
+                    <!-- Appliances Table -->
+                    <div>
+                        <h4 style="font-size:1.05rem; color:#0284c7; margin:0 0 0.75rem; font-weight:700;">Electrical Appliances</h4>
+                        <table style="width:100%; border-collapse:collapse; font-size:0.92rem;">
+                            <tbody>
+                                <tr style="border-bottom:1px solid #f1f5f9;">
+                                    <td style="padding:0.75rem 0; color:#334155;">Portable Speaker</td>
+                                    <td style="padding:0.75rem 0; text-align:right; font-weight:700; color:#0f172a;">₱100 – ₱300</td>
+                                </tr>
+                                <tr style="border-bottom:1px solid #f1f5f9;">
+                                    <td style="padding:0.75rem 0; color:#334155;">Rice Cooker</td>
+                                    <td style="padding:0.75rem 0; text-align:right; font-weight:700; color:#0f172a;">₱150 – ₱200</td>
+                                </tr>
+                                <tr style="border-bottom:1px solid #f1f5f9;">
+                                    <td style="padding:0.75rem 0; color:#334155;">Electric Kettle</td>
+                                    <td style="padding:0.75rem 0; text-align:right; font-weight:700; color:#0f172a;">₱150</td>
+                                </tr>
+                                <tr style="border-bottom:1px solid #f1f5f9;">
+                                    <td style="padding:0.75rem 0; color:#334155;">Electric Fan</td>
+                                    <td style="padding:0.75rem 0; text-align:right; font-weight:700; color:#0f172a;">₱100 – ₱200</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding:0.75rem 0; color:#334155;">Electric Stove</td>
+                                    <td style="padding:0.75rem 0; text-align:right; font-weight:700; color:#0f172a;">₱250 – ₱400</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Beverages Table -->
+                    <div>
+                        <h4 style="font-size:1.05rem; color:#0284c7; margin:0 0 0.75rem; font-weight:700;">Beverage Corkages</h4>
+                        <table style="width:100%; border-collapse:collapse; font-size:0.92rem;">
+                            <tbody>
+                                <tr style="border-bottom:1px solid #f1f5f9;">
+                                    <td style="padding:0.75rem 0; color:#334155;">Beer (Small Bottle)</td>
+                                    <td style="padding:0.75rem 0; text-align:right; font-weight:700; color:#0f172a;">₱20 / bottle</td>
+                                </tr>
+                                <tr style="border-bottom:1px solid #f1f5f9;">
+                                    <td style="padding:0.75rem 0; color:#334155;">Beer (Big Bottle / Liter)</td>
+                                    <td style="padding:0.75rem 0; text-align:right; font-weight:700; color:#0f172a;">₱50 / bottle</td>
+                                </tr>
+                                <tr style="border-bottom:1px solid #f1f5f9;">
+                                    <td style="padding:0.75rem 0; color:#334155;">Wine Bottle</td>
+                                    <td style="padding:0.75rem 0; text-align:right; font-weight:700; color:#0f172a;">₱100 / bottle</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding:0.75rem 0; color:#be123c; font-weight:600;">Hard Liquor / Spirits</td>
+                                    <td style="padding:0.75rem 0; text-align:right; font-weight:700; color:#be123c;">Strictly Prohibited</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Park Info & Guidelines Section -->
+    <section class="section" id="info">
+        <div class="section-header">
+            <span class="section-tag">VISITOR INFORMATION</span>
+            <h2 class="section-title">Park Hours, Rules, Swimwear &amp; Parking Guidelines</h2>
+            <p class="section-description">
+                Please review our park guidelines to ensure a safe, fun, and memorable splash experience for everyone.
+            </p>
+        </div>
+
+        <div class="info-cards-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:1.75rem;">
+            <div style="background:#fff; border-radius:14px; padding:2rem; border:1px solid #e2e8f0; box-shadow:var(--shadow-sm); display:flex; flex-direction:column; justify-content:space-between;">
+                <div>
+                    <h3 style="font-size:1.2rem; color:var(--primary); margin-bottom:1rem;">Operating Hours (10HRS Shifts)</h3>
+                    <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:0.75rem; line-height:1.6;">
+                        <strong>Day Shift (10hrs):</strong> 7:00 AM – 5:00 PM<br>
+                        <strong>Night Shift (10hrs):</strong> 7:00 PM – 5:00 AM<br>
+                        <strong>Overnight Stay (22hrs):</strong> Check-in / Checkout<br>
+                        <strong>Maintenance Break:</strong> 5:00 PM – 7:00 PM
+                    </p>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:0.4rem; padding-top:0.5rem;">
+                    <span style="display:inline-block; font-size:0.75rem; background:#e0f2fe; color:#0369a1; padding:0.25rem 0.65rem; border-radius:12px; font-weight:700;">Open Daily</span>
+                    <span style="display:inline-block; font-size:0.75rem; background:#dcfce7; color:#166534; padding:0.25rem 0.65rem; border-radius:12px; font-weight:700;">Kids &lt;3ft FREE</span>
+                </div>
+            </div>
+
+            <div style="background:#fff; border-radius:14px; padding:2rem; border:1px solid #e2e8f0; box-shadow:var(--shadow-sm); display:flex; flex-direction:column; justify-content:space-between;">
+                <div>
+                    <h3 style="font-size:1.2rem; color:var(--primary); margin-bottom:1rem;">Swimwear Dress Code</h3>
+                    <p style="color:var(--text-muted); font-size:0.92rem; line-height:1.6;">
+                        Proper nylon or rashguard swimwear is strictly required in all pools. Cotton shirts, denim shorts, cargo pants, and garments with zippers/buttons are not permitted on slides.
+                    </p>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:0.4rem; padding-top:0.5rem;">
+                    <span style="display:inline-block; font-size:0.75rem; background:#f0fdf4; color:#15803d; padding:0.25rem 0.65rem; border-radius:12px; font-weight:700;">Rashguards Allowed</span>
+                    <span style="display:inline-block; font-size:0.75rem; background:#fee2e2; color:#b91c1c; padding:0.25rem 0.65rem; border-radius:12px; font-weight:700;">No Cotton on Slides</span>
+                </div>
+            </div>
+
+            <div style="background:#fff; border-radius:14px; padding:2rem; border:1px solid #e2e8f0; box-shadow:var(--shadow-sm); display:flex; flex-direction:column; justify-content:space-between;">
+                <div>
+                    <h3 style="font-size:1.2rem; color:var(--primary); margin-bottom:1rem;">Lockers &amp; Safety</h3>
+                    <p style="color:var(--text-muted); font-size:0.92rem; line-height:1.6;">
+                        Digital keyless lockers are available for rental at ₱50/day. Certified lifesavers and medical first-aid stations are active across all pool zones.
+                    </p>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:0.4rem; padding-top:0.5rem;">
+                    <span style="display:inline-block; font-size:0.75rem; background:#fef3c7; color:#92400e; padding:0.25rem 0.65rem; border-radius:12px; font-weight:700;">₱50 Locker Rental</span>
+                    <span style="display:inline-block; font-size:0.75rem; background:#e0f2fe; color:#0369a1; padding:0.25rem 0.65rem; border-radius:12px; font-weight:700;">Lifeguards on Duty</span>
+                </div>
+            </div>
+
+            <!-- Free Parking & Vehicle Guidelines Card -->
+            <div style="background:#fff; border-radius:14px; padding:2rem; border:1px solid #e2e8f0; box-shadow:var(--shadow-sm); display:flex; flex-direction:column; justify-content:space-between;">
+                <div>
+                    <h3 style="font-size:1.2rem; color:var(--primary); margin-bottom:1rem; display:flex; align-items:center; gap:0.5rem;">
+                        Free Parking &amp; Vehicle Guidelines
+                    </h3>
+                    <p style="color:var(--text-muted); font-size:0.92rem; line-height:1.6; margin-bottom:0.75rem;">
+                        Complimentary secured on-site parking for all day visitors and overnight resort guests. Accommodates 100+ private vehicles, vans, and motorcycles with 24/7 CCTV &amp; security marshals.
+                    </p>
+                    <ul style="margin:0 0 1rem 1.15rem; padding:0; font-size:0.86rem; color:#475569; line-height:1.6;">
+                        <li><strong>Head-In Parking Only:</strong> Park strictly within designated marked bays.</li>
+                        <li><strong>Keep Lanes Clear:</strong> Absolutely no double parking or blocking emergency fire exits.</li>
+                        <li><strong>Overnight Guests:</strong> Register vehicle plate at reception to receive a parking pass.</li>
+                        <li><strong>Vehicle Safety:</strong> Please lock doors; management is not liable for left valuables.</li>
+                    </ul>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:0.4rem; padding-top:0.5rem;">
+                    <span style="display:inline-block; font-size:0.75rem; background:#dcfce7; color:#166534; padding:0.25rem 0.65rem; border-radius:12px; font-weight:700;">100% Free Parking</span>
+                    <span style="display:inline-block; font-size:0.75rem; background:#e0f2fe; color:#0369a1; padding:0.25rem 0.65rem; border-radius:12px; font-weight:700;">100+ Slots • 24/7 Guarded</span>
+                    <span style="display:inline-block; font-size:0.75rem; background:#fef3c7; color:#92400e; padding:0.25rem 0.65rem; border-radius:12px; font-weight:700;">Overnight Pass Valid</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Official Guest Reminders & Noise Policy Banner -->
+        <div class="park-reminders-card" id="reminders">
+            <!-- Alert Banner Header -->
+            <div class="park-alert-header">
+                <div class="park-alert-header-left">
+                    <div class="park-alert-icon-box" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                            <line x1="12" y1="9" x2="12" y2="13"></line>
+                            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                        </svg>
+                    </div>
+                    <div class="park-alert-header-titles">
+                        <h3>IMPORTANT GUEST GUIDELINES &amp; NOISE ORDINANCE</h3>
+                        <p>Coco Valley Richnez Water Park Management — Official Mandatory Advisory</p>
+                    </div>
+                </div>
+                <div class="park-alert-badge-ordinance">
+                    Cavite Ordinance No. 166
+                </div>
+            </div>
+
+            <!-- Alert Notice Ticker Bar -->
+            <div class="park-alert-ticker">
+                <div class="park-alert-ticker-left">
+                    <span class="park-alert-ticker-tag">MANDATORY RESORT POLICY</span>
+                    <span>All guests and overnight visitors are strictly required to observe quiet hours and resort safety ordinances.</span>
+                </div>
+                <div class="park-alert-ticker-right">
+                    <span>Strictly Enforced by Park Marshals &amp; PNP</span>
+                </div>
+            </div>
+
+            <!-- Alert Body Content -->
+            <div class="park-alert-body">
+                <!-- Poster Image Display (Automatic Enlarge on Click/Tap) -->
+                <div class="park-poster-frame">
+                    <div class="park-poster-header-tag">
+                        <span>Official Park Notice</span>
+                        <span>Provincial Ordinance 166</span>
+                    </div>
+                    <div class="park-poster-box" onclick="openReminderImageModal()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openReminderImageModal();}" aria-label="View full size Official Waterpark Reminders poster">
+                        <img src="assets/images/reminders.png" alt="Coco Valley Waterpark Noise Policy Reminders Poster">
+                    </div>
+                    <div class="park-poster-quickfacts">
+                        <div class="park-poster-fact-item">
+                            <span class="fact-label">Videoke Curfew</span>
+                            <strong class="fact-value">Strictly 10:00 PM Cutoff</strong>
+                        </div>
+                        <div class="park-poster-fact-item">
+                            <span class="fact-label">Overnight Speakers</span>
+                            <strong class="fact-value">Not Allowed Inside Resort</strong>
+                        </div>
+                        <div class="park-poster-fact-item">
+                            <span class="fact-label">Security &amp; Compliance</span>
+                            <strong class="fact-value">24/7 Park Marshal &amp; PNP Patrol</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Breakdown & Rules Details -->
+                <div class="park-alert-details">
+                    <div class="park-alert-content-pill">
+                        Provincial Law Compliance Notice
+                    </div>
+
+                    <h4 class="park-alert-heading">
+                        We want everyone to have a restful stay, especially during the night.
+                    </h4>
+                    
+                    <p class="park-alert-intro">
+                        Under the Provincial Ordinance No. 166 (also known as <em>"The Noise Ordinance in the Province of Cavite"</em>), these policies are strictly enforced for the peace, comfort, and safety of all guests and resort neighbors:
+                    </p>
+
+                    <div class="park-alert-rules-list">
+                        <!-- Rule 1: Videoke Curfew -->
+                        <div class="park-alert-rule-card">
+                            <span class="park-alert-rule-icon">01</span>
+                            <div class="park-alert-rule-content">
+                                <div class="park-alert-rule-top">
+                                    <h5 class="park-alert-rule-title">VIDEOKE CURFEW: 10:00 PM ONLY</h5>
+                                    <span class="park-alert-rule-tag">STRICT CUTOFF</span>
+                                </div>
+                                <span class="park-alert-rule-desc">All videoke and karaoke sound systems must cease operation promptly at 10:00 PM. No extension is allowed under provincial law.</span>
+                            </div>
+                        </div>
+
+                        <!-- Rule 2: Overnight Speakers Prohibited -->
+                        <div class="park-alert-rule-card">
+                            <span class="park-alert-rule-icon">02</span>
+                            <div class="park-alert-rule-content">
+                                <div class="park-alert-rule-top">
+                                    <h5 class="park-alert-rule-title">SPEAKERS FOR OVERNIGHT STAY ARE NOT ALLOWED</h5>
+                                    <span class="park-alert-rule-tag">ZERO TOLERANCE</span>
+                                </div>
+                                <span class="park-alert-rule-desc">Loudspeakers, sound boxes, and portable Bluetooth speakers are strictly prohibited inside the resort during overnight stays.</span>
+                            </div>
+                        </div>
+
+                        <!-- Rule 3: Parking Regulations & Vehicle Protocol -->
+                        <div class="park-alert-rule-card" style="border-left-color:#0284c7;">
+                            <span class="park-alert-rule-icon" style="background:#e0f2fe; color:#0284c7; border-color:#bae6fd;">03</span>
+                            <div class="park-alert-rule-content">
+                                <div class="park-alert-rule-top">
+                                    <h5 class="park-alert-rule-title" style="color:#0369a1 !important;">PARKING REGULATIONS &amp; VEHICLE PROTOCOL</h5>
+                                    <span class="park-alert-rule-tag" style="background:#e0f2fe; color:#0369a1; border-color:#7dd3fc;">FACILITY CODE</span>
+                                </div>
+                                <span class="park-alert-rule-desc">Park head-in inside designated bays only. Strictly no double parking or blocking driveway exits and emergency fire lanes. Lock all vehicle doors; resort management is not liable for unattended valuables inside vehicles. Overnight vehicles must display a valid parking pass on the dashboard.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Enforcement Warning Callout -->
+                    <div class="park-alert-enforce-box">
+                        <div class="park-alert-enforce-badge">NOTICE</div>
+                        <div>
+                            <strong>Zero-Tolerance Enforcement:</strong>
+                            <span>Non-compliance will result in immediate equipment confiscation, forfeiture of reservation without refund, and escort off resort premises by Cavite PNP or local authorities.</span>
+                        </div>
+                    </div>
+
+                    <div class="park-alert-footer">
+                        <span class="park-alert-footer-note">
+                            These policies are in place to ensure the comfort of all our guests and neighbors.
+                        </span>
+                        <strong class="park-alert-footer-sign">— Coco Valley Richnez Water Park Management</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guest Reviews Carousel & Feedback Submission Section -->
+    <section class="section" id="reviews" style="background:linear-gradient(180deg, #f0f9ff 0%, #f8fafc 100%); border-top:1px solid #bae6fd;">
+        <style>
+            .reviews-layout-grid {
+                display: grid;
+                grid-template-columns: 1.35fr 1fr;
+                gap: 2.25rem;
+                align-items: start;
+            }
+            @media (max-width: 980px) {
+                .reviews-layout-grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+            .guest-carousel-box {
+                background: #ffffff;
+                border-radius: 22px;
+                border: 1.5px solid #cbd5e1;
+                padding: 2rem;
+                box-shadow: 0 12px 35px rgba(2, 132, 199, 0.08);
+                position: relative;
+                overflow: hidden;
+            }
+            .guest-carousel-header {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 1rem;
+                margin-bottom: 1.5rem;
+                padding-bottom: 1rem;
+                border-bottom: 1px solid #f1f5f9;
+            }
+            .rating-summary-pill {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.65rem;
+                background: #fffbeb;
+                border: 1px solid #fde68a;
+                padding: 0.5rem 1rem;
+                border-radius: 999px;
+            }
+            .carousel-nav-btns {
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+            }
+            .review-nav-btn {
+                width: 38px;
+                height: 38px;
+                border-radius: 50%;
+                border: 1.5px solid #cbd5e1;
+                background: #ffffff;
+                color: #0f172a;
+                font-size: 1.15rem;
+                font-weight: 700;
+                cursor: pointer;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                transition: all 0.2s ease;
+            }
+            .review-nav-btn:hover {
+                background: #0284c7;
+                color: #ffffff;
+                border-color: #0284c7;
+                transform: translateY(-1px);
+            }
+            .guest-review-slide {
+                display: none;
+                animation: guestSlideAnim 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+            }
+            .guest-review-slide.active {
+                display: block;
+            }
+            @keyframes guestSlideAnim {
+                from { opacity: 0; transform: translateX(18px); }
+                to { opacity: 1; transform: translateX(0); }
+            }
+            .review-quote-card {
+                background: #f8fafc;
+                border: 1px solid #e2e8f0;
+                border-radius: 16px;
+                padding: 1.5rem;
+                margin-bottom: 1.25rem;
+                position: relative;
+            }
+            .review-stars {
+                color: #f59e0b;
+                font-size: 1.15rem;
+                letter-spacing: 2px;
+            }
+            .review-cat-badge {
+                background: #e0f2fe;
+                color: #0369a1;
+                font-size: 0.72rem;
+                font-weight: 800;
+                padding: 0.25rem 0.75rem;
+                border-radius: 999px;
+                text-transform: uppercase;
+                letter-spacing: 0.04em;
+            }
+            .review-staff-reply {
+                margin-top: 1rem;
+                background: #ecfdf5;
+                border: 1px solid #a7f3d0;
+                border-left: 4px solid #10b981;
+                border-radius: 0 10px 10px 0;
+                padding: 0.85rem 1rem;
+                font-size: 0.86rem;
+                color: #065f46;
+            }
+            .review-dots-bar {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 0.45rem;
+                margin-top: 1rem;
+            }
+            .review-dot-btn {
+                width: 9px;
+                height: 9px;
+                border-radius: 999px;
+                background: #cbd5e1;
+                border: none;
+                padding: 0;
+                cursor: pointer;
+                transition: all 0.25s ease;
+            }
+            .review-dot-btn.active {
+                width: 26px;
+                background: #0284c7;
+            }
+            /* Mini Ticker of Recent Reviews */
+            .reviews-ticker-strip {
+                display: flex;
+                gap: 0.75rem;
+                overflow-x: auto;
+                padding-top: 1rem;
+                border-top: 1px dashed #e2e8f0;
+                scrollbar-width: thin;
+            }
+            .ticker-mini-pill {
+                flex: 0 0 auto;
+                background: #f1f5f9;
+                border: 1px solid #e2e8f0;
+                border-radius: 12px;
+                padding: 0.55rem 0.85rem;
+                font-size: 0.78rem;
+                cursor: pointer;
+                transition: all 0.2s ease;
+                max-width: 220px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .ticker-mini-pill.active, .ticker-mini-pill:hover {
+                background: #e0f2fe;
+                border-color: #38bdf8;
+                color: #0369a1;
+                font-weight: 700;
+            }
+            /* Feedback Submission Form Card */
+            .feedback-form-card {
+                background: #ffffff;
+                border-radius: 22px;
+                border: 2px solid #0284c7;
+                padding: 2rem;
+                box-shadow: 0 12px 35px rgba(2, 132, 199, 0.12);
+            }
+            .star-picker-row {
+                display: inline-flex;
+                flex-direction: row-reverse;
+                justify-content: flex-end;
+                gap: 0.35rem;
+            }
+            .star-picker-row input {
+                display: none;
+            }
+            .star-picker-row label {
+                font-size: 2rem;
+                color: #cbd5e1;
+                cursor: pointer;
+                transition: color 0.15s ease, transform 0.15s ease;
+                line-height: 1;
+            }
+            .star-picker-row label:hover,
+            .star-picker-row label:hover ~ label,
+            .star-picker-row input:checked ~ label {
+                color: #f59e0b;
+                transform: scale(1.08);
+            }
+            .fb-input {
+                width: 100%;
+                padding: 0.75rem 0.95rem;
+                border: 1.5px solid #cbd5e1;
+                border-radius: 10px;
+                font-family: inherit;
+                font-size: 0.92rem;
+                color: #0f172a;
+                background: #f8fafc;
+                transition: all 0.2s ease;
+            }
+            .fb-input:focus {
+                outline: none;
+                border-color: #0284c7;
+                background: #ffffff;
+                box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.12);
+            }
+        </style>
+
+        <div class="section-header">
+            <span class="section-tag">VERIFIED GUEST EXPERIENCES</span>
+            <h2 class="section-title">Guest Reviews &amp; Share Your Feedback</h2>
+            <p class="section-description">
+                Read real stories from families, barkadas, and overnight guests at Coco Valley Richnez Waterpark—or submit your own review below!
+            </p>
+        </div>
+
+        <div class="reviews-layout-grid">
+            <!-- LEFT: Moving Guest Reviews Carousel -->
+            <div class="guest-carousel-box" id="publicReviewsCarousel">
+                <div class="guest-carousel-header">
+                    <div class="rating-summary-pill">
+                        <span style="color:#f59e0b; font-size:1.25rem;">★★★★★</span>
+                        <div>
+                            <strong style="font-size:1.05rem; color:#0f172a;" id="publicAvgRatingVal">4.8 / 5.0</strong>
+                            <span style="font-size:0.8rem; color:#64748b; margin-left:0.25rem;">(<span id="publicTotalReviewsCount">8</span> Verified Reviews)</span>
+                        </div>
+                    </div>
+                    <div class="carousel-nav-btns">
+                        <span id="publicSlideCounter" style="font-size:0.8rem; font-weight:700; color:#64748b; margin-right:0.35rem;">1 / 8</span>
+                        <button type="button" class="review-nav-btn" onclick="changePublicReviewSlide(-1)" title="Previous Review" aria-label="Previous Review">‹</button>
+                        <button type="button" class="review-nav-btn" onclick="changePublicReviewSlide(1)" title="Next Review" aria-label="Next Review">›</button>
+                    </div>
+                </div>
+
+                <div id="publicReviewsViewport">
+                                                                    <div class="guest-review-slide active" data-index="0">
+                            <div class="review-quote-card">
+                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+                                    <div class="review-stars">★★★★☆</div>
+                                    <span class="review-cat-badge">Cabanas &amp; Cottages</span>
+                                </div>
+
+                                                                    <h4 style="margin:0 0 0.5rem; font-size:1.18rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800;">
+                                        "Request for More Extra Folding Chairs Near Valley Cottage"
+                                    </h4>
+                                
+                                <p style="margin:0 0 1.25rem; font-size:0.98rem; color:#334155; line-height:1.65; font-style:italic;">
+                                    "Had so much fun at Valley Cottage! Everything was great, we just wished we reserved an extra folding table &amp; chairs set earlier because rentals were in high demand by noon."
+                                </p>
+
+                                <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; padding-top:0.85rem; border-top:1px solid #e2e8f0;">
+                                    <div style="display:flex; align-items:center; gap:0.7rem;">
+                                        <div style="width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg, #0284c7, #0369a1); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:0.95rem;">
+                                            T                                        </div>
+                                        <div>
+                                            <strong style="display:block; font-size:0.92rem; color:#0f172a;">Trisha &amp; Dasma Barkada</strong>
+                                            <span style="font-size:0.76rem; color:#059669; font-weight:700;">✓ Verified Resort Visitor</span>
+                                        </div>
+                                    </div>
+                                    <span style="font-size:0.78rem; color:#64748b; font-weight:600;">
+                                        Nov 04, 2026                                    </span>
+                                </div>
+
+                                                            </div>
+                        </div>
+                                                <div class="guest-review-slide " data-index="1">
+                            <div class="review-quote-card">
+                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+                                    <div class="review-stars">★★★★★</div>
+                                    <span class="review-cat-badge">Attractions &amp; Slides</span>
+                                </div>
+
+                                                                    <h4 style="margin:0 0 0.5rem; font-size:1.18rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800;">
+                                        "Safe Kiddie Splash Kingdom &amp; Spacious Parking"
+                                    </h4>
+                                
+                                <p style="margin:0 0 1.25rem; font-size:0.98rem; color:#334155; line-height:1.65; font-style:italic;">
+                                    "Brought my two toddlers (under 3ft got in FREE!) and they spent 4 hours straight at the Kiddie Pirate Splash Kingdom. Free gated parking along Molino-Paliparan Road was also super secure."
+                                </p>
+
+                                <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; padding-top:0.85rem; border-top:1px solid #e2e8f0;">
+                                    <div style="display:flex; align-items:center; gap:0.7rem;">
+                                        <div style="width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg, #0284c7, #0369a1); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:0.95rem;">
+                                            R                                        </div>
+                                        <div>
+                                            <strong style="display:block; font-size:0.92rem; color:#0f172a;">Rica Jane Soriano</strong>
+                                            <span style="font-size:0.76rem; color:#059669; font-weight:700;">✓ Verified Resort Visitor</span>
+                                        </div>
+                                    </div>
+                                    <span style="font-size:0.78rem; color:#64748b; font-weight:600;">
+                                        Nov 03, 2026                                    </span>
+                                </div>
+
+                                                                    <div class="review-staff-reply">
+                                        <strong style="display:block; margin-bottom:0.2rem; color:#047857;">💬 Coco Valley Guest Care Response:</strong>
+                                        <span>Thank you, Mommy Rica! We are happy your little ones loved the Kiddie Splash Kingdom and enjoyed our complimentary admission for kids under 3ft.</span>
+                                    </div>
+                                                            </div>
+                        </div>
+                                                <div class="guest-review-slide " data-index="2">
+                            <div class="review-quote-card">
+                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+                                    <div class="review-stars">★★★★☆</div>
+                                    <span class="review-cat-badge">Food &amp; POS Store</span>
+                                </div>
+
+                                                                    <h4 style="margin:0 0 0.5rem; font-size:1.18rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800;">
+                                        "Busy Poolside Snack Bar at Peak Lunch Hour"
+                                    </h4>
+                                
+                                <p style="margin:0 0 1.25rem; font-size:0.98rem; color:#334155; line-height:1.65; font-style:italic;">
+                                    "Pools and slides are 10/10! Just a heads-up that the poolside snack bar queue got a bit long around 12:30 PM on Sunday, though the cashier was polite and our halo-halo and grilled burgers were fresh."
+                                </p>
+
+                                <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; padding-top:0.85rem; border-top:1px solid #e2e8f0;">
+                                    <div style="display:flex; align-items:center; gap:0.7rem;">
+                                        <div style="width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg, #0284c7, #0369a1); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:0.95rem;">
+                                            J                                        </div>
+                                        <div>
+                                            <strong style="display:block; font-size:0.92rem; color:#0f172a;">Jerome Bautista</strong>
+                                            <span style="font-size:0.76rem; color:#059669; font-weight:700;">✓ Verified Resort Visitor</span>
+                                        </div>
+                                    </div>
+                                    <span style="font-size:0.78rem; color:#64748b; font-weight:600;">
+                                        Nov 03, 2026                                    </span>
+                                </div>
+
+                                                            </div>
+                        </div>
+                                                <div class="guest-review-slide " data-index="3">
+                            <div class="review-quote-card">
+                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+                                    <div class="review-stars">★★★★★</div>
+                                    <span class="review-cat-badge">Booking &amp; Gate Entry</span>
+                                </div>
+
+                                                                    <h4 style="margin:0 0 0.5rem; font-size:1.18rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800;">
+                                        "Great Family Room Overnight Package (Free Passes!)"
+                                    </h4>
+                                
+                                <p style="margin:0 0 1.25rem; font-size:0.98rem; color:#334155; line-height:1.65; font-style:italic;">
+                                    "The 22-hour Family Room stay already included 4 free waterpark entrance passes which saved us a lot. Beds were crisp, AC was cold, and the 10:00 PM videoke curfew meant we actually slept peacefully!"
+                                </p>
+
+                                <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; padding-top:0.85rem; border-top:1px solid #e2e8f0;">
+                                    <div style="display:flex; align-items:center; gap:0.7rem;">
+                                        <div style="width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg, #0284c7, #0369a1); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:0.95rem;">
+                                            K                                        </div>
+                                        <div>
+                                            <strong style="display:block; font-size:0.92rem; color:#0f172a;">Katrina &amp; Paolo Santos</strong>
+                                            <span style="font-size:0.76rem; color:#059669; font-weight:700;">✓ Verified Resort Visitor</span>
+                                        </div>
+                                    </div>
+                                    <span style="font-size:0.78rem; color:#64748b; font-weight:600;">
+                                        Nov 02, 2026                                    </span>
+                                </div>
+
+                                                                    <div class="review-staff-reply">
+                                        <strong style="display:block; margin-bottom:0.2rem; color:#047857;">💬 Coco Valley Guest Care Response:</strong>
+                                        <span>Thank you, Katrina &amp; Paolo! We strictly enforce the 10:00 PM quiet curfew so our overnight room guests enjoy a restful resort stay.</span>
+                                    </div>
+                                                            </div>
+                        </div>
+                                                <div class="guest-review-slide " data-index="4">
+                            <div class="review-quote-card">
+                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+                                    <div class="review-stars">★★★★★</div>
+                                    <span class="review-cat-badge">Staff &amp; Cleanliness</span>
+                                </div>
+
+                                                                    <h4 style="margin:0 0 0.5rem; font-size:1.18rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800;">
+                                        "Spotless Shower Rooms &amp; Easy BBQ Grill Rental"
+                                    </h4>
+                                
+                                <p style="margin:0 0 1.25rem; font-size:0.98rem; color:#334155; line-height:1.65; font-style:italic;">
+                                    "Restrooms and shower cubicles near the Big Gazebo area were kept clean and dry all afternoon. We also rented a charcoal BBQ grill and cooler box right from the poolside POS counter—very convenient!"
+                                </p>
+
+                                <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; padding-top:0.85rem; border-top:1px solid #e2e8f0;">
+                                    <div style="display:flex; align-items:center; gap:0.7rem;">
+                                        <div style="width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg, #0284c7, #0369a1); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:0.95rem;">
+                                            M                                        </div>
+                                        <div>
+                                            <strong style="display:block; font-size:0.92rem; color:#0f172a;">Mark Anthony Reyes</strong>
+                                            <span style="font-size:0.76rem; color:#059669; font-weight:700;">✓ Verified Resort Visitor</span>
+                                        </div>
+                                    </div>
+                                    <span style="font-size:0.78rem; color:#64748b; font-weight:600;">
+                                        Nov 01, 2026                                    </span>
+                                </div>
+
+                                                                    <div class="review-staff-reply">
+                                        <strong style="display:block; margin-bottom:0.2rem; color:#047857;">💬 Coco Valley Guest Care Response:</strong>
+                                        <span>Thank you, Mark! Our housekeeping and POS teams work hard to keep facilities spotless and rental gear ready for your cookouts.</span>
+                                    </div>
+                                                            </div>
+                        </div>
+                                                <div class="guest-review-slide " data-index="5">
+                            <div class="review-quote-card">
+                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+                                    <div class="review-stars">★★★★★</div>
+                                    <span class="review-cat-badge">Pools &amp; Lazy River</span>
+                                </div>
+
+                                                                    <h4 style="margin:0 0 0.5rem; font-size:1.18rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800;">
+                                        "Magical Illuminated Night Swim Experience"
+                                    </h4>
+                                
+                                <p style="margin:0 0 1.25rem; font-size:0.98rem; color:#334155; line-height:1.65; font-style:italic;">
+                                    "First time trying the 7:00 PM Night Swim shift with our barkada and the LED-lit pools and Lazy Coconut River looked incredible! Lifeguards were attentive at every corner even at night."
+                                </p>
+
+                                <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; padding-top:0.85rem; border-top:1px solid #e2e8f0;">
+                                    <div style="display:flex; align-items:center; gap:0.7rem;">
+                                        <div style="width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg, #0284c7, #0369a1); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:0.95rem;">
+                                            A                                        </div>
+                                        <div>
+                                            <strong style="display:block; font-size:0.92rem; color:#0f172a;">Alyssa Mae Tolentino</strong>
+                                            <span style="font-size:0.76rem; color:#059669; font-weight:700;">✓ Verified Resort Visitor</span>
+                                        </div>
+                                    </div>
+                                    <span style="font-size:0.78rem; color:#64748b; font-weight:600;">
+                                        Oct 30, 2026                                    </span>
+                                </div>
+
+                                                                    <div class="review-staff-reply">
+                                        <strong style="display:block; margin-bottom:0.2rem; color:#047857;">💬 Coco Valley Guest Care Response:</strong>
+                                        <span>We love hearing this, Alyssa! Our LED-lit Night Swim and Lazy Coconut River are definitely barkada favorites. Thank you for commending our lifeguards!</span>
+                                    </div>
+                                                            </div>
+                        </div>
+                                                <div class="guest-review-slide " data-index="6">
+                            <div class="review-quote-card">
+                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+                                    <div class="review-stars">★★★★★</div>
+                                    <span class="review-cat-badge">Cabanas &amp; Cottages</span>
+                                </div>
+
+                                                                    <h4 style="margin:0 0 0.5rem; font-size:1.18rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800;">
+                                        "Worth It Air-Conditioned Veranda &amp; Family Stay"
+                                    </h4>
+                                
+                                <p style="margin:0 0 1.25rem; font-size:0.98rem; color:#334155; line-height:1.65; font-style:italic;">
+                                    "Booked the Air-Conditioned Veranda for 18 family members celebrating Lola&#039;s 70th birthday. Having a cold lounge right in front of the main pool made it comfortable for our seniors while the grandkids swam all day."
+                                </p>
+
+                                <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; padding-top:0.85rem; border-top:1px solid #e2e8f0;">
+                                    <div style="display:flex; align-items:center; gap:0.7rem;">
+                                        <div style="width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg, #0284c7, #0369a1); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:0.95rem;">
+                                            E                                        </div>
+                                        <div>
+                                            <strong style="display:block; font-size:0.92rem; color:#0f172a;">Engr. Dennis Villanueva</strong>
+                                            <span style="font-size:0.76rem; color:#059669; font-weight:700;">✓ Verified Resort Visitor</span>
+                                        </div>
+                                    </div>
+                                    <span style="font-size:0.78rem; color:#64748b; font-weight:600;">
+                                        Oct 29, 2026                                    </span>
+                                </div>
+
+                                                                    <div class="review-staff-reply">
+                                        <strong style="display:block; margin-bottom:0.2rem; color:#047857;">💬 Coco Valley Guest Care Response:</strong>
+                                        <span>Happy 70th Birthday to your Lola, Engr. Dennis! Thank you for choosing our Aircon Veranda for your family celebration.</span>
+                                    </div>
+                                                            </div>
+                        </div>
+                                                <div class="guest-review-slide " data-index="7">
+                            <div class="review-quote-card">
+                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+                                    <div class="review-stars">★★★★★</div>
+                                    <span class="review-cat-badge">Attractions &amp; Slides</span>
+                                </div>
+
+                                                                    <h4 style="margin:0 0 0.5rem; font-size:1.18rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800;">
+                                        "Digital QR Gate Pass &amp; Aqua Cyclone Slides!"
+                                    </h4>
+                                
+                                <p style="margin:0 0 1.25rem; font-size:0.98rem; color:#334155; line-height:1.65; font-style:italic;">
+                                    "Super smooth online booking! Our PayMongo QR pass scanned at the main gate in less than 10 seconds. The 5-story Aqua Cyclone twin slides and the wave pool were a huge hit with our kids!"
+                                </p>
+
+                                <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; padding-top:0.85rem; border-top:1px solid #e2e8f0;">
+                                    <div style="display:flex; align-items:center; gap:0.7rem;">
+                                        <div style="width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg, #0284c7, #0369a1); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:0.95rem;">
+                                            C                                        </div>
+                                        <div>
+                                            <strong style="display:block; font-size:0.92rem; color:#0f172a;">Camille &amp; Marco Mendoza</strong>
+                                            <span style="font-size:0.76rem; color:#059669; font-weight:700;">✓ Verified Resort Visitor</span>
+                                        </div>
+                                    </div>
+                                    <span style="font-size:0.78rem; color:#64748b; font-weight:600;">
+                                        Oct 28, 2026                                    </span>
+                                </div>
+
+                                                                    <div class="review-staff-reply">
+                                        <strong style="display:block; margin-bottom:0.2rem; color:#047857;">💬 Coco Valley Guest Care Response:</strong>
+                                        <span>Thank you so much, Camille &amp; Marco! We are thrilled your family had a blast on the Aqua Cyclone slides and enjoyed our fast QR gate check-in. See you again soon!</span>
+                                    </div>
+                                                            </div>
+                        </div>
+                                                            </div>
+
+                <!-- Interactive Dots -->
+                <div class="review-dots-bar" id="publicReviewsDots">
+                                            <button type="button" class="review-dot-btn active" onclick="goToPublicReviewSlide(0)" aria-label="Go to review 1"></button>
+                                            <button type="button" class="review-dot-btn " onclick="goToPublicReviewSlide(1)" aria-label="Go to review 2"></button>
+                                            <button type="button" class="review-dot-btn " onclick="goToPublicReviewSlide(2)" aria-label="Go to review 3"></button>
+                                            <button type="button" class="review-dot-btn " onclick="goToPublicReviewSlide(3)" aria-label="Go to review 4"></button>
+                                            <button type="button" class="review-dot-btn " onclick="goToPublicReviewSlide(4)" aria-label="Go to review 5"></button>
+                                            <button type="button" class="review-dot-btn " onclick="goToPublicReviewSlide(5)" aria-label="Go to review 6"></button>
+                                            <button type="button" class="review-dot-btn " onclick="goToPublicReviewSlide(6)" aria-label="Go to review 7"></button>
+                                            <button type="button" class="review-dot-btn " onclick="goToPublicReviewSlide(7)" aria-label="Go to review 8"></button>
+                                    </div>
+
+                <!-- Quick Clickable Guest Switcher Strip -->
+                <div class="reviews-ticker-strip" id="publicReviewsTicker">
+                                            <div class="ticker-mini-pill active" onclick="goToPublicReviewSlide(0)">
+                            ★4 &bull; Trisha &amp; Dasma Barkada                        </div>
+                                            <div class="ticker-mini-pill " onclick="goToPublicReviewSlide(1)">
+                            ★5 &bull; Rica Jane Soriano                        </div>
+                                            <div class="ticker-mini-pill " onclick="goToPublicReviewSlide(2)">
+                            ★4 &bull; Jerome Bautista                        </div>
+                                            <div class="ticker-mini-pill " onclick="goToPublicReviewSlide(3)">
+                            ★5 &bull; Katrina &amp; Paolo Santos                        </div>
+                                            <div class="ticker-mini-pill " onclick="goToPublicReviewSlide(4)">
+                            ★5 &bull; Mark Anthony Reyes                        </div>
+                                            <div class="ticker-mini-pill " onclick="goToPublicReviewSlide(5)">
+                            ★5 &bull; Alyssa Mae Tolentino                        </div>
+                                            <div class="ticker-mini-pill " onclick="goToPublicReviewSlide(6)">
+                            ★5 &bull; Engr. Dennis Villanueva                        </div>
+                                            <div class="ticker-mini-pill " onclick="goToPublicReviewSlide(7)">
+                            ★5 &bull; Camille &amp; Marco Mendoza                        </div>
+                                    </div>
+            </div>
+
+            <!-- RIGHT: Customer Feedback Submission Form -->
+            <div class="feedback-form-card">
+                <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.5rem;">
+                    <span style="background:#e0f2fe; color:#0284c7; font-size:0.72rem; font-weight:800; padding:0.25rem 0.7rem; border-radius:999px; text-transform:uppercase;">GUEST FEEDBACK FORM</span>
+                    <span style="font-size:0.78rem; color:#64748b; font-weight:600;">Instant Publish</span>
+                </div>
+                <h3 style="margin:0 0 0.35rem; font-size:1.35rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800;">
+                    Share Your Coco Valley Experience
+                </h3>
+                <p style="margin:0 0 1.25rem; font-size:0.86rem; color:#64748b; line-height:1.45;">
+                    How was your swim, cottage stay, or online booking? Your feedback helps our resort team serve you better!
+                </p>
+
+                <div id="publicFeedbackAlert" style="display:none; padding:0.85rem 1rem; border-radius:12px; margin-bottom:1rem; font-size:0.86rem; font-weight:600;"></div>
+
+                <form id="publicFeedbackForm" onsubmit="submitPublicGuestFeedback(event)">
+                    <input type="hidden" name="customer_id" value="0">
+
+                    <div style="margin-bottom:1rem;">
+                        <label style="display:block; font-size:0.8rem; font-weight:700; color:#334155; text-transform:uppercase; margin-bottom:0.35rem;">Overall Rating *</label>
+                        <div style="display:flex; align-items:center; justify-content:space-between; background:#f8fafc; border:1px solid #e2e8f0; padding:0.45rem 0.9rem; border-radius:12px;">
+                            <div class="star-picker-row">
+                                <input type="radio" id="pubStar5" name="rating" value="5" checked onchange="updateStarLabel(5)">
+                                <label for="pubStar5" title="5 Stars - Excellent">★</label>
+                                <input type="radio" id="pubStar4" name="rating" value="4" onchange="updateStarLabel(4)">
+                                <label for="pubStar4" title="4 Stars - Very Good">★</label>
+                                <input type="radio" id="pubStar3" name="rating" value="3" onchange="updateStarLabel(3)">
+                                <label for="pubStar3" title="3 Stars - Good">★</label>
+                                <input type="radio" id="pubStar2" name="rating" value="2" onchange="updateStarLabel(2)">
+                                <label for="pubStar2" title="2 Stars - Fair">★</label>
+                                <input type="radio" id="pubStar1" name="rating" value="1" onchange="updateStarLabel(1)">
+                                <label for="pubStar1" title="1 Star - Poor">★</label>
+                            </div>
+                            <span id="pubStarRatingLabel" style="font-size:0.82rem; font-weight:700; color:#d97706;">5.0 — Excellent!</span>
+                        </div>
+                    </div>
+
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.85rem; margin-bottom:1rem;">
+                        <div>
+                            <label style="display:block; font-size:0.8rem; font-weight:700; color:#334155; text-transform:uppercase; margin-bottom:0.35rem;">Your Name *</label>
+                            <input type="text" name="customer_name" class="fb-input" required placeholder="e.g., Camille Mendoza" value="">
+                        </div>
+                        <div>
+                            <label style="display:block; font-size:0.8rem; font-weight:700; color:#334155; text-transform:uppercase; margin-bottom:0.35rem;">Category</label>
+                            <select name="category" class="fb-input">
+                                <option value="Attractions & Slides">Attractions &amp; Slides</option>
+                                <option value="Pools & Lazy River">Pools &amp; Lazy River</option>
+                                <option value="Cabanas & Cottages">Cabanas &amp; Cottages</option>
+                                <option value="Booking & Gate Entry">Booking &amp; Gate Entry</option>
+                                <option value="Food & POS Store">Food &amp; POS Store</option>
+                                <option value="Staff & Cleanliness">Staff &amp; Cleanliness</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom:1rem;">
+                        <label style="display:block; font-size:0.8rem; font-weight:700; color:#334155; text-transform:uppercase; margin-bottom:0.35rem;">Review Headline / Title *</label>
+                        <input type="text" name="subject" class="fb-input" required placeholder="e.g., Super fun Aqua Cyclone slides & clean cottages!">
+                    </div>
+
+                    <div style="margin-bottom:1.25rem;">
+                        <label style="display:block; font-size:0.8rem; font-weight:700; color:#334155; text-transform:uppercase; margin-bottom:0.35rem;">Your Feedback / Review *</label>
+                        <textarea name="message" rows="3" class="fb-input" required placeholder="Tell us what you loved about your visit or how we can improve..."></textarea>
+                    </div>
+
+                    <button type="submit" id="publicFeedbackSubmitBtn" class="btn btn-primary" style="width:100%; padding:0.85rem; font-weight:800; font-size:0.95rem; border-radius:12px;">
+                        Submit Guest Review →
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <script>
+        (function() {
+            let curIdx = 0;
+            let timer = null;
+
+            function getSlides() {
+                return document.querySelectorAll('#publicReviewsViewport .guest-review-slide');
+            }
+            function getDots() {
+                return document.querySelectorAll('#publicReviewsDots .review-dot-btn');
+            }
+            function getPills() {
+                return document.querySelectorAll('#publicReviewsTicker .ticker-mini-pill');
+            }
+
+            function showPublicSlide(idx) {
+                const slides = getSlides();
+                const dots = getDots();
+                const pills = getPills();
+                if (!slides.length) return;
+
+                curIdx = (idx + slides.length) % slides.length;
+                slides.forEach((s, i) => s.classList.toggle('active', i === curIdx));
+                dots.forEach((d, i) => d.classList.toggle('active', i === curIdx));
+                pills.forEach((p, i) => p.classList.toggle('active', i === curIdx));
+
+                const counter = document.getElementById('publicSlideCounter');
+                if (counter) counter.textContent = (curIdx + 1) + ' / ' + slides.length;
+            }
+
+            function startAuto() {
+                stopAuto();
+                timer = setInterval(() => showPublicSlide(curIdx + 1), 5200);
+            }
+            function stopAuto() {
+                if (timer) {
+                    clearInterval(timer);
+                    timer = null;
+                }
+            }
+
+            window.changePublicReviewSlide = function(delta) {
+                showPublicSlide(curIdx + delta);
+                startAuto();
+            };
+            window.goToPublicReviewSlide = function(idx) {
+                showPublicSlide(idx);
+                startAuto();
+            };
+
+            const box = document.getElementById('publicReviewsCarousel');
+            if (box) {
+                box.addEventListener('mouseenter', stopAuto);
+                box.addEventListener('mouseleave', startAuto);
+            }
+            startAuto();
+
+            window.updateStarLabel = function(val) {
+                const labels = {
+                    5: '5.0 — Excellent!',
+                    4: '4.0 — Very Good',
+                    3: '3.0 — Good',
+                    2: '2.0 — Fair',
+                    1: '1.0 — Needs Improvement'
+                };
+                const el = document.getElementById('pubStarRatingLabel');
+                if (el) el.textContent = labels[val] || (val + '.0 Stars');
+            };
+
+            window.submitPublicGuestFeedback = function(e) {
+                e.preventDefault();
+                const form = document.getElementById('publicFeedbackForm');
+                const btn = document.getElementById('publicFeedbackSubmitBtn');
+                const alertBox = document.getElementById('publicFeedbackAlert');
+                if (!form || !btn) return;
+
+                btn.disabled = true;
+                btn.textContent = 'Submitting your review...';
+                if (alertBox) alertBox.style.display = 'none';
+
+                const fd = new FormData(form);
+                fetch('api.php?action=submit_feedback', {
+                    method: 'POST',
+                    body: fd
+                })
+                .then(r => r.json())
+                .then(res => {
+                    btn.disabled = false;
+                    btn.textContent = 'Submit Guest Review →';
+                    if (res.success && res.data) {
+                        if (alertBox) {
+                            alertBox.style.display = 'block';
+                            alertBox.style.background = '#dcfce7';
+                            alertBox.style.color = '#166534';
+                            alertBox.style.border = '1px solid #86efac';
+                            alertBox.innerHTML = '✓ ' + (res.message || 'Thank you! Your review has been added to our guest carousel.');
+                        }
+                        // Dynamically prepend slide into carousel so customer sees it right away!
+                        const d = res.data;
+                        const rStars = Math.max(1, Math.min(5, parseInt(d.rating || 5, 10)));
+                        const starsStr = '★'.repeat(rStars) + '☆'.repeat(5 - rStars);
+                        const initChar = (d.customer_name || 'G').trim().charAt(0).toUpperCase();
+                        const viewport = document.getElementById('publicReviewsViewport');
+                        const dotsBar = document.getElementById('publicReviewsDots');
+                        const ticker = document.getElementById('publicReviewsTicker');
+
+                        if (viewport) {
+                            const newIndex = getSlides().length;
+                            const slideDiv = document.createElement('div');
+                            slideDiv.className = 'guest-review-slide';
+                            slideDiv.setAttribute('data-index', newIndex);
+                            slideDiv.innerHTML = `
+                                <div class="review-quote-card">
+                                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+                                        <div class="review-stars">${starsStr}</div>
+                                        <span class="review-cat-badge">${d.category || 'Resort Visit'}</span>
+                                    </div>
+                                    <h4 style="margin:0 0 0.5rem; font-size:1.18rem; color:#0f172a; font-family:'Outfit',sans-serif; font-weight:800;"></h4>
+                                    <p style="margin:0 0 1.25rem; font-size:0.98rem; color:#334155; line-height:1.65; font-style:italic;"></p>
+                                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; padding-top:0.85rem; border-top:1px solid #e2e8f0;">
+                                        <div style="display:flex; align-items:center; gap:0.7rem;">
+                                            <div style="width:38px; height:38px; border-radius:50%; background:linear-gradient(135deg, #0284c7, #0369a1); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:0.95rem;">${initChar}</div>
+                                            <div>
+                                                <strong class="new-rev-author" style="display:block; font-size:0.92rem; color:#0f172a;"></strong>
+                                                <span style="font-size:0.76rem; color:#059669; font-weight:700;">✓ Just Submitted</span>
+                                            </div>
+                                        </div>
+                                        <span style="font-size:0.78rem; color:#64748b; font-weight:600;">Just now</span>
+                                    </div>
+                                </div>
+                            `;
+                            slideDiv.querySelector('h4').textContent = '"' + (d.subject || 'Resort Visit') + '"';
+                            slideDiv.querySelector('p').textContent = '"' + (d.message || '') + '"';
+                            slideDiv.querySelector('.new-rev-author').textContent = d.customer_name || 'Verified Guest';
+                            viewport.appendChild(slideDiv);
+
+                            if (dotsBar) {
+                                const dotBtn = document.createElement('button');
+                                dotBtn.type = 'button';
+                                dotBtn.className = 'review-dot-btn';
+                                dotBtn.onclick = () => window.goToPublicReviewSlide(newIndex);
+                                dotsBar.appendChild(dotBtn);
+                            }
+                            if (ticker) {
+                                const pill = document.createElement('div');
+                                pill.className = 'ticker-mini-pill';
+                                pill.textContent = '★' + rStars + ' • ' + (d.customer_name || 'Guest');
+                                pill.onclick = () => window.goToPublicReviewSlide(newIndex);
+                                ticker.insertBefore(pill, ticker.firstChild);
+                            }
+                            const cntEl = document.getElementById('publicTotalReviewsCount');
+                            if (cntEl) cntEl.textContent = parseInt(cntEl.textContent || '0', 10) + 1;
+
+                            window.goToPublicReviewSlide(newIndex);
+                        }
+                        form.querySelector('input[name="subject"]').value = '';
+                        form.querySelector('textarea[name="message"]').value = '';
+                    } else {
+                        if (alertBox) {
+                            alertBox.style.display = 'block';
+                            alertBox.style.background = '#fee2e2';
+                            alertBox.style.color = '#991b1b';
+                            alertBox.style.border = '1px solid #fca5a5';
+                            alertBox.textContent = '✕ ' + (res.message || 'Could not submit feedback.');
+                        }
+                    }
+                })
+                .catch(() => {
+                    btn.disabled = false;
+                    btn.textContent = 'Submit Guest Review →';
+                });
+            };
+        })();
+        </script>
+    </section>
+
+    <!-- Location & Directions Section -->
+    <section class="section" id="location" style="background:#fff; border-top:1px solid #e2e8f0; border-bottom:1px solid #e2e8f0;">
+        <div class="section-header">
+            <span class="section-tag">FIND US & GET DIRECTIONS</span>
+            <h2 class="section-title">Park Location & Contact Info</h2>
+            <p class="section-description">
+                Easily accessible via Molino-Paliparan Road in Dasmariñas, Cavite!
+            </p>
+        </div>
+
+        <div class="location-grid" style="display:grid; gap:2.5rem; align-items:center;">
+            <!-- Location Info Card -->
+            <div style="background:#f8fafc; border-radius:16px; padding:2rem; border:1px solid #e2e8f0; box-shadow:var(--shadow-sm);">
+                <h3 style="font-size:1.35rem; color:var(--dark-bg); margin-bottom:1rem; display:flex; align-items:center; gap:0.5rem;">
+                    Coco Valley Richnez Waterpark
+                </h3>
+                
+                <div style="margin-bottom:1.25rem;">
+                    <strong style="display:block; color:var(--primary); font-size:0.85rem; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:0.3rem;">Address &amp; Commute Access</strong>
+                    <p style="font-size:1.02rem; font-weight:600; color:var(--text-main); margin:0 0 0.25rem;">
+                        315 Molino-Paliparan Road, Paliparan 3, Dasmariñas, Cavite, Philippines
+                    </p>
+                    <span style="font-size:0.85rem; color:var(--text-muted);">Accessible via public PUJ/UV Express routes and Waze / Google Maps navigation.</span>
+                </div>
+
+                <div class="location-contacts-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1.25rem;">
+                    <div>
+                        <strong style="display:block; color:var(--primary); font-size:0.85rem; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:0.3rem;">Official Hotline</strong>
+                        <p style="font-size:0.95rem; font-weight:700; color:var(--primary);">0929 221 4914</p>
+                    </div>
+                    <div>
+                        <strong style="display:block; color:var(--primary); font-size:0.85rem; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:0.3rem;">Email Inquiries</strong>
+                        <p style="font-size:0.95rem; font-weight:600;">info@cocovalley.ph</p>
+                    </div>
+                </div>
+
+                <div style="background:#f0fdf4; border-radius:12px; padding:1rem; border:1px solid #86efac; margin-bottom:1.5rem;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.3rem;">
+                        <strong style="color:#166534; font-size:0.9rem;">Free Gated Parking Facility:</strong>
+                        <span style="background:#dcfce7; color:#15803d; font-size:0.72rem; font-weight:800; padding:0.15rem 0.5rem; border-radius:10px;">100+ SLOTS</span>
+                    </div>
+                    <p style="font-size:0.88rem; color:#14532d; margin:0; line-height:1.5;">
+                        Spacious, secure on-site parking for all guests (cars, vans, buses, and motorcycles). Gated perimeter with 24/7 CCTV &amp; security marshals. Head-in parking is strictly enforced.
+                    </p>
+                </div>
+
+                <a href="https://maps.google.com/?q=315+Paliparan+3,+Dasmari%C3%B1as,+Cavite" target="_blank" class="btn btn-primary" style="width:100%; text-align:center;">
+                    Open Location in Google Maps / Waze →
+                </a>
+            </div>
+
+            <!-- Park Location Map -->
+            <div style="border-radius:16px; overflow:hidden; border:1px solid #cbd5e1; box-shadow:var(--shadow-sm); height:380px; position:relative; background:#e2e8f0;">
+                <div id="parkMap" style="width:100%; height:100%;">
+                    <iframe 
+                        title="Coco Valley Richnez Waterpark Location Map"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        loading="lazy" 
+                        allowfullscreen
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=120.9700%2C14.3050%2C121.0000%2C14.3300&amp;layer=mapnik&amp;marker=14.3175%2C120.9850">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>Coco Valley Richnez Waterpark</h2>
+                <p>
+                    The premier waterpark destination featuring refreshing resort swimming pools, high-octane water slides, and poolside cabana rentals in Dasmariñas, Cavite.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#attractions">Park Attractions</a></li>
+                    <li><a href="#rates">Admission Rates</a></li>
+                    <li><a href="#info">Visitor Rules</a></li>
+                    <li><a href="#reviews">Guest Reviews &amp; Feedback</a></li>
+                    <li><a href="#location">Park Location Map</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-links">
+                    <li>Hotline: 0929 221 4914</li>
+                    <li>Email: info@cocovalley.ph</li>
+                    <li>Location: 315 Paliparan 3, Dasmariñas, Cavite</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Customer Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#" onclick="CustomerApp.openBookingModal(); return false;">Book Passes</a></li>
+                    <li><a href="#reviews">Submit Guest Feedback</a></li>
+                    <li><a href="login.php">My Account & Passes</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Coco Valley Richnez Waterpark. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 class="modal-title">Online Reservation &amp; Booking</h3>
+                <button class="modal-close" onclick="CustomerApp.closeBookingModal()">✕</button>
+            </div>
+            
+            <div class="modal-body">
+                <!-- Step Indicator Bar -->
+                <div class="booking-steps">
+                    <div class="step-item active" id="stepIndicator1">
+                        <div class="step-circle">1</div>
+                        <span class="step-label">Date &amp; Shift</span>
+                    </div>
+                    <div class="step-item" id="stepIndicator2">
+                        <div class="step-circle">2</div>
+                        <span class="step-label" id="stepIndicatorLabel2">Passes</span>
+                    </div>
+                    <div class="step-item" id="stepIndicator3">
+                        <div class="step-circle">3</div>
+                        <span class="step-label">Guest Info</span>
+                    </div>
+                    <div class="step-item" id="stepIndicator4">
+                        <div class="step-circle">4</div>
+                        <span class="step-label">Payment</span>
+                    </div>
+                </div>
+
+                <div id="bookingModalBody">
+                    <!-- Dynamic Step Wizard Rendered Here -->
+                </div>
+            </div>
+
+            <div class="modal-footer" id="bookingModalFooter">
+                <!-- Dynamic Footer Buttons -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div class="modal-overlay" id="confirmationModal">
+        <div class="modal-box" style="max-width:540px;">
+            <div class="modal-body" id="confirmationModalBody">
+                <!-- Dynamic Confirmation Content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms & Conditions Modal -->
+    <div class="modal-overlay" id="termsModal" style="display:none; z-index:100010;" onclick="if(event.target===this) CustomerApp.closeTermsModal()">
+        <div class="modal-box" style="max-width:680px; max-height:88vh; display:flex; flex-direction:column; padding:0; border-radius:16px; overflow:hidden;">
+            <div class="modal-header" style="padding:1.25rem 1.5rem; background:linear-gradient(135deg, #0369a1, #0284c7); color:#fff; display:flex; justify-content:space-between; align-items:center;">
+                <div style="display:flex; align-items:center; gap:0.6rem;">
+                    <span style="font-size:1.3rem;">📜</span>
+                    <h3 class="modal-title" style="margin:0; font-size:1.2rem; color:#fff; font-weight:700;">Terms &amp; Conditions &amp; Resort Policies</h3>
+                </div>
+                <button class="modal-close" style="color:#fff; background:rgba(255,255,255,0.2); border:none; width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:1.1rem; display:flex; align-items:center; justify-content:center;" onclick="CustomerApp.closeTermsModal()">✕</button>
+            </div>
+            
+            <div class="modal-body" style="overflow-y:auto; padding:1.5rem; font-size:0.88rem; line-height:1.6; color:#334155;">
+                <div style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:10px; padding:0.9rem 1.1rem; margin-bottom:1.25rem;">
+                    <strong style="color:#0369a1; font-size:0.92rem; display:block; margin-bottom:0.25rem;">Coco Valley Richnez Waterpark — Guest Booking Agreement</strong>
+                    <span style="color:#0c4a6e; font-size:0.82rem;">Please review our reservation, payment, cancellation, and facility guidelines before confirming your payment.</span>
+                </div>
+
+                <div style="margin-bottom:1.2rem;" id="termsPolicySection">
+                    <h4 style="color:#0f172a; font-size:0.95rem; margin:0 0 0.4rem 0; display:flex; align-items:center; gap:0.4rem;">
+                        <span style="color:#0284c7;">1.</span> 50% Downpayment &amp; Advantage Guarantee (2-Hour Grace Period)
+                    </h4>
+                    <p style="margin:0 0 0.4rem 0; color:#475569;">
+                        To protect resort capacity and prevent unverified booking no-shows, all online reservations require at least a <strong>50% downpayment</strong> via GCash QR Ph.
+                    </p>
+                    <p style="margin:0 0 0.4rem 0; color:#475569;">
+                        <strong>🛡️ Late-Arrival Protection Guarantee:</strong> Your confirmed downpayment guarantees an automatic <strong>2-hour grace period</strong> from your scheduled arrival time, keeping your reserved cottage, room, and entrance passes securely held even during heavy traffic or transit delays without risk of cancellation.
+                    </p>
+                    <p style="margin:0; color:#475569;">
+                        <strong>Remaining Balance Settlement:</strong> Remaining balances may be settled upon arrival at the front desk cashier counter in physical cash, card, or e-wallet.
+                    </p>
+                </div>
+
+                <div style="margin-bottom:1.2rem;" id="cancellationPolicySection">
+                    <h4 style="color:#0f172a; font-size:0.95rem; margin:0 0 0.4rem 0; display:flex; align-items:center; gap:0.4rem;">
+                        <span style="color:#0284c7;">2.</span> Cancellation &amp; Non-Refundable Policy
+                    </h4>
+                    <p style="margin:0 0 0.4rem 0; color:#475569;">
+                        Once processed, all downpayments and reservation payments are <strong>strictly non-refundable</strong> as facility allocations and passes are exclusively reserved for your party.
+                    </p>
+                    <p style="margin:0; color:#475569;">
+                        Rescheduling or date adjustments are not permitted under resort policy.
+                    </p>
+                </div>
+
+                <div style="margin-bottom:1.2rem;" id="resortPoliciesSection">
+                    <h4 style="color:#0f172a; font-size:0.95rem; margin:0 0 0.4rem 0; display:flex; align-items:center; gap:0.4rem;">
+                        <span style="color:#0284c7;">3.</span> Resort Stay &amp; Park Rules (Cavite Ordinance No. 166)
+                    </h4>
+                    <ul style="margin:0; padding-left:1.2rem; color:#475569; display:flex; flex-direction:column; gap:0.35rem;">
+                        <li><strong>Free Gated Parking:</strong> Free gated on-site parking is available for registered guests (head-in parking only; keep fire lanes clear at all times).</li>
+                        <li><strong>Videoke &amp; Sound Curfew:</strong> Videoke operations must strictly cease at <strong>10:00 PM</strong> per Cavite Provincial Ordinance No. 166. Portable loudspeakers are prohibited for night/overnight stays.</li>
+                        <li><strong>Minors &amp; Adult Guardian:</strong> Minors (aged 17 and below) must be accompanied and actively supervised by an adult guardian.</li>
+                        <li><strong>Proper Swimwear:</strong> Proper swimming attire (spandex, nylon swimwear) is mandatory in all swimming pools. Cotton shirts and denim pants are strictly not permitted in the water.</li>
+                        <li><strong>Food &amp; Grilling:</strong> Cooked food and snacks are permitted in reserved cottages. Open charcoal grilling is restricted to designated resort grill stations only.</li>
+                    </ul>
+                </div>
+
+                <div style="margin-bottom:1.2rem;" id="corkagePoliciesSection">
+                    <h4 style="color:#0f172a; font-size:0.95rem; margin:0 0 0.35rem 0; display:flex; align-items:center; gap:0.4rem;">
+                        <span style="color:#0284c7;">4.</span> Corkage Fees &amp; Outside Item Regulations
+                    </h4>
+                    <p style="margin:0 0 0.6rem 0; color:#475569; font-size:0.83rem;">
+                        Guests bringing outside cooking appliances and beverages are subject to the following standard corkage fees upon resort entry:
+                    </p>
+                    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:1rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:0.85rem 1rem; font-size:0.82rem;">
+                        <div>
+                            <strong style="display:block; color:#0284c7; margin-bottom:0.35rem;">Electrical Appliances</strong>
+                            <div style="display:flex; justify-content:space-between; padding:0.22rem 0; border-bottom:1px solid #e2e8f0;"><span>Portable Speaker</span><strong>₱100 – ₱300</strong></div>
+                            <div style="display:flex; justify-content:space-between; padding:0.22rem 0; border-bottom:1px solid #e2e8f0;"><span>Rice Cooker</span><strong>₱150 – ₱200</strong></div>
+                            <div style="display:flex; justify-content:space-between; padding:0.22rem 0; border-bottom:1px solid #e2e8f0;"><span>Electric Kettle</span><strong>₱150</strong></div>
+                            <div style="display:flex; justify-content:space-between; padding:0.22rem 0; border-bottom:1px solid #e2e8f0;"><span>Electric Fan</span><strong>₱100 – ₱200</strong></div>
+                            <div style="display:flex; justify-content:space-between; padding:0.22rem 0;"><span>Electric Stove</span><strong>₱250 – ₱400</strong></div>
+                        </div>
+                        <div>
+                            <strong style="display:block; color:#0284c7; margin-bottom:0.35rem;">Beverage Corkages</strong>
+                            <div style="display:flex; justify-content:space-between; padding:0.22rem 0; border-bottom:1px solid #e2e8f0;"><span>Beer (Small Bottle)</span><strong>₱20 / bottle</strong></div>
+                            <div style="display:flex; justify-content:space-between; padding:0.22rem 0; border-bottom:1px solid #e2e8f0;"><span>Beer (Big Bottle / Liter)</span><strong>₱50 / bottle</strong></div>
+                            <div style="display:flex; justify-content:space-between; padding:0.22rem 0; border-bottom:1px solid #e2e8f0;"><span>Wine Bottle</span><strong>₱100 / bottle</strong></div>
+                            <div style="display:flex; justify-content:space-between; padding:0.3rem 0.45rem; margin-top:0.25rem; background:#fff1f2; border:1px solid #fecdd3; border-radius:6px; color:#be123c; font-weight:700;"><span>Hard Liquor / Spirits</span><span>Strictly Prohibited</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="color:#0f172a; font-size:0.95rem; margin:0 0 0.4rem 0; display:flex; align-items:center; gap:0.4rem;">
+                        <span style="color:#0284c7;">5.</span> Electronic Payment Authorization &amp; Data Security
+                    </h4>
+                    <p style="margin:0; color:#475569;">
+                        By confirming, you authorize Coco Valley Richnez Waterpark to verify your designated GCash payment reference number for your reservation.
+                    </p>
+                </div>
+            </div>
+
+            <div class="modal-footer" style="padding:1rem 1.5rem; background:#f8fafc; border-top:1px solid #e2e8f0; display:flex; justify-content:space-between; align-items:center;">
+                <span style="font-size:0.8rem; color:#64748b;">By clicking accept, you acknowledge all policies.</span>
+                <button type="button" class="btn btn-primary" style="background:linear-gradient(135deg, #0284c7, #0369a1); color:#fff; padding:0.6rem 1.6rem; border:none; border-radius:8px; font-weight:700; cursor:pointer;" onclick="CustomerApp.acceptTermsFromModal()">I Understand &amp; Agree ✓</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Customer Account Portal Modal Drawer -->
+    <div class="modal-overlay" id="portalModal">
+        <div class="modal-box" style="max-width:640px;">
+            <div class="modal-header">
+                <h3 class="modal-title">My Customer Account</h3>
+                <button class="modal-close" onclick="document.getElementById('portalModal').classList.remove('active')">✕</button>
+            </div>
+            <div class="modal-body" id="portalModalBody">
+                <!-- Customer Bookings & Passes -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Customer Logout Verification Alert Modal -->
+    <div class="modal-overlay logout-verification-modal" id="customerLogoutModal" aria-hidden="true" role="dialog" aria-labelledby="logoutModalTitle" aria-describedby="logoutModalDesc">
+        <div class="modal-box logout-modal-card">
+            <div class="logout-modal-content">
+                <h3 class="logout-modal-title" id="logoutModalTitle">Confirm Sign Out</h3>
+                <p class="logout-modal-desc" id="logoutModalDesc">
+                    Are you sure you want to log out of your customer account? You will need to sign in again to view your bookings and access your digital passes.
+                </p>
+                <div class="logout-modal-actions">
+                    <button type="button" class="btn btn-outline logout-modal-btn-cancel" id="cancelLogoutBtn" onclick="closeLogoutVerificationModal()">
+                        Stay Signed In
+                    </button>
+                    <a href="customer/logout.php" class="btn btn-danger logout-modal-btn-confirm" id="confirmLogoutBtn">
+                        Yes, Sign Out
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reminder Image Preview Modal Lightbox -->
+    <div class="modal-overlay" id="reminderModal" style="display:none; position:fixed; inset:0; width:100vw; height:100dvh; background:rgba(15,23,42,0.86); z-index:99999; align-items:center; justify-content:center; padding:0.85rem;" onclick="if(event.target===this) closeReminderImageModal()">
+        <div class="reminder-lightbox-card" style="background:#fff; max-width:720px; width:100%; border-radius:18px; padding:1.15rem; box-shadow:0 25px 60px rgba(0,0,0,0.5); position:relative; max-height:92dvh; overflow-y:auto; -webkit-overflow-scrolling:touch;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.85rem; border-bottom:1px solid #e2e8f0; padding-bottom:0.65rem; gap:0.5rem;">
+                <div style="display:flex; align-items:center; gap:0.5rem;">
+                    <h3 style="margin:0; font-size:1.15rem; font-weight:800; color:#dc2626;">Official Waterpark Reminders</h3>
+                </div>
+                <button type="button" onclick="closeReminderImageModal()" aria-label="Close enlarged poster" style="background:#f1f5f9; border:1px solid #e2e8f0; border-radius:50%; width:34px; height:34px; display:inline-flex; align-items:center; justify-content:center; font-size:1.1rem; font-weight:700; cursor:pointer; color:#475569; line-height:1; flex-shrink:0;">✕</button>
+            </div>
+            <img src="assets/images/reminders.png" alt="Coco Valley Reminders Poster" style="width:100%; height:auto; border-radius:10px; display:block; box-shadow:0 4px 16px rgba(0,0,0,0.08);">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:1rem; flex-wrap:wrap; gap:0.75rem;">
+                <span style="font-size:0.82rem; color:#64748b; font-weight:600;">Under Cavite Provincial Ordinance No. 166</span>
+                <button type="button" class="btn btn-primary" onclick="closeReminderImageModal()" style="padding:0.5rem 1.35rem; font-weight:700;">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Inject Logged-In Customer Context for Seamless Instant Booking -->
+    <script>
+        window.COCO_LOGGED_IN_CUSTOMER = null;
+        window.COCO_INITIAL_AVAILABILITY = {"date":"2026-12-08","shift":"day","shift_label":"Day 7:00 AM \u2013 5:00 PM","cottages":{"small_cottage":{"id":"small_cottage","name":"Small Cottage","pax":10,"total_units":10,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":10,"is_available":true},"small_gazebo":{"id":"small_gazebo","name":"Small Gazebo","pax":15,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"valley":{"id":"valley","name":"Valley Cottage","pax":15,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"big_gazebo":{"id":"big_gazebo","name":"Big Gazebo","pax":20,"total_units":5,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":5,"is_available":true},"big_lane":{"id":"big_lane","name":"Big Lane","pax":25,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"cavana":{"id":"cavana","name":"Cavana (VIP Cabana)","pax":25,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"veranda_ac":{"id":"veranda_ac","name":"Veranda (with AC)","pax":25,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"valley_cottage":{"id":"valley","name":"Valley Cottage","pax":15,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true},"veranda":{"id":"veranda_ac","name":"Veranda (with AC)","pax":25,"total_units":3,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":3,"is_available":true}},"rooms":{"standard":{"id":"standard","name":"Standard Room","pax":2,"max_pax":2,"total_units":4,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":4,"is_available":true},"family":{"id":"family","name":"Family Room","pax":4,"max_pax":10,"total_units":4,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":4,"is_available":true},"barkada":{"id":"barkada","name":"Barkada Room","pax":12,"max_pax":20,"total_units":2,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":2,"is_available":true},"deluxe":{"id":"standard","name":"Standard Room","pax":2,"max_pax":2,"total_units":4,"maintenance":0,"maintenance_reasons":[],"maintenance_reason_text":"","booked":0,"available":4,"is_available":true}},"total_cottages_available":30,"total_cottages_count":30,"total_rooms_available":10,"total_rooms_count":10};
+    </script>
+
+    <!-- Client Interactivity Script -->
+    <script src="assets/barcode.js"></script>
+    <script src="assets/numeric-inputs.js"></script>
+    <script>
+(function () {
+  var demoDataPromise = null;
+  function loadDemoData() {
+    if (!demoDataPromise) {
+      demoDataPromise = fetch('./assets/demo-api.json').then(function (r) { return r.json(); });
+    }
+    return demoDataPromise;
+  }
+
+  window.showCocoValleyDemoNotice = function (actionLabel) {
+    var existing = document.getElementById('cv-static-demo-modal');
+    if (existing) existing.remove();
+    var overlay = document.createElement('div');
+    overlay.id = 'cv-static-demo-modal';
+    overlay.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(9,14,26,0.72);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:16px;';
+    overlay.innerHTML =
+      '<div role="dialog" aria-modal="true" style="max-width:440px;width:100%;background:#0F172A;color:#F1F5F9;border:1px solid #334155;border-radius:16px;padding:24px;box-shadow:0 24px 48px rgba(0,0,0,0.45);font-family:system-ui,-apple-system,sans-serif;">' +
+      '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;">' +
+      '<span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#60A5FA;">Static Portfolio Preview</span>' +
+      '<button type="button" id="cv-demo-close-x" aria-label="Close notice" style="background:transparent;border:none;color:#94A3B8;font-size:20px;cursor:pointer;line-height:1;">&times;</button>' +
+      '</div>' +
+      '<h3 style="margin:0 0 8px;font-size:18px;font-weight:700;color:#FFFFFF;">' + (actionLabel || 'Backend Feature') + '</h3>' +
+      '<p style="margin:0 0 18px;font-size:14px;line-height:1.55;color:#CBD5E1;">This is a static frontend preview hosted on GitHub Pages. Full PHP + MySQL authentication, online booking, inventory management, and POS modules run on a PHP/MySQL server environment.</p>' +
+      '<button type="button" id="cv-demo-close-btn" style="width:100%;padding:10px 16px;border:none;border-radius:10px;background:linear-gradient(90deg,#2563EB,#7C3AED);color:#FFFFFF;font-size:14px;font-weight:600;cursor:pointer;">Got it</button>' +
+      '</div>';
+    document.body.appendChild(overlay);
+    function close() { overlay.remove(); }
+    overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+    document.getElementById('cv-demo-close-x').addEventListener('click', close);
+    document.getElementById('cv-demo-close-btn').addEventListener('click', close);
+  };
+
+  var origFetch = window.fetch.bind(window);
+  window.fetch = function (input, init) {
+    var url = typeof input === 'string' ? input : (input && input.url) || '';
+    if (url.indexOf('api.php') !== -1) {
+      var match = url.match(/[?&]action=([^&]+)/);
+      var action = match ? decodeURIComponent(match[1]) : '';
+      return loadDemoData().then(function (data) {
+        var payload = data[action] || { success: false, message: 'Static preview mode', data: [] };
+        return new Response(JSON.stringify(payload), {
+          status: 200,
+          headers: { 'Content-Type': 'application/json' }
+        });
+      });
+    }
+    return origFetch(input, init);
+  };
+
+  document.addEventListener('click', function (e) {
+    var link = e.target && e.target.closest ? e.target.closest('a') : null;
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    if (/^(login\.php|register\.php|customer\/logout\.php)/i.test(href)) {
+      e.preventDefault();
+      var label = /register/i.test(href) ? 'Customer Registration' : (/logout/i.test(href) ? 'Customer Logout' : 'Customer Login');
+      window.showCocoValleyDemoNotice(label);
+    }
+  }, true);
+})();
+</script>
+    <script src="assets/customer.js"></script>
+
+    <script>
+        function openReminderImageModal() {
+            const m = document.getElementById('reminderModal');
+            if (m) {
+                m.style.display = 'flex';
+                m.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+        function closeReminderImageModal() {
+            const m = document.getElementById('reminderModal');
+            if (m) {
+                m.classList.remove('active');
+                m.style.display = 'none';
+                document.body.style.overflow = '';
+            }
+        }
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeReminderImageModal();
+                if (typeof closeLogoutVerificationModal === 'function') {
+                    closeLogoutVerificationModal();
+                }
+            }
+        });
+
+        // Customer Logout Verification Modal Handlers
+        window.confirmCustomerLogout = function(event, targetAction) {
+            if (event && typeof event.preventDefault === 'function') {
+                event.preventDefault();
+                event.stopPropagation();
+            }
+            const modal = document.getElementById('customerLogoutModal');
+            if (!modal) {
+                if (window.confirm("Are you sure you want to log out of your customer account?")) {
+                    if (typeof targetAction === 'function') {
+                        targetAction();
+                    } else if (typeof targetAction === 'string' && targetAction) {
+                        window.location.href = targetAction;
+                    } else {
+                        window.location.href = 'customer/logout.php';
+                    }
+                }
+                return false;
+            }
+
+            const confirmBtn = document.getElementById('confirmLogoutBtn');
+            if (confirmBtn) {
+                if (typeof targetAction === 'function') {
+                    confirmBtn.onclick = function(e) {
+                        e.preventDefault();
+                        closeLogoutVerificationModal();
+                        targetAction();
+                    };
+                    confirmBtn.removeAttribute('href');
+                } else {
+                    const url = (typeof targetAction === 'string' && targetAction) ? targetAction : 'customer/logout.php';
+                    confirmBtn.onclick = null;
+                    confirmBtn.setAttribute('href', url);
+                }
+            }
+
+            modal.style.display = 'flex';
+            requestAnimationFrame(() => {
+                modal.classList.add('active');
+                modal.setAttribute('aria-hidden', 'false');
+            });
+            document.body.style.overflow = 'hidden';
+
+            const cancelBtn = document.getElementById('cancelLogoutBtn');
+            if (cancelBtn) {
+                cancelBtn.focus();
+            }
+            return false;
+        };
+
+        window.closeLogoutVerificationModal = function() {
+            const modal = document.getElementById('customerLogoutModal');
+            if (modal) {
+                modal.classList.remove('active');
+                modal.setAttribute('aria-hidden', 'true');
+                setTimeout(() => {
+                    if (!modal.classList.contains('active')) {
+                        modal.style.display = 'none';
+                    }
+                }, 260);
+                document.body.style.overflow = '';
+            }
+        };
+
+        document.addEventListener('click', function(e) {
+            const modal = document.getElementById('customerLogoutModal');
+            if (modal && e.target === modal) {
+                closeLogoutVerificationModal();
+            }
+        });
+    </script>
+</body>
+</html>
